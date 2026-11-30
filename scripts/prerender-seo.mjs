@@ -249,7 +249,7 @@ const staticRoutes = [
     route: '/services',
     title: 'Real Estate Services Gurgaon | Broker, Channel Partner & Consultant | LSR Realty',
     description: 'LSR Realty provides real estate brokerage, channel partner advisory and consultancy services in Gurgaon: office leasing, retail leasing, HNI and NRI investment advisory, market research and deal structuring.',
-    keywords: 'real estate broker Gurgaon, real estate channel partner Gurgaon, property broker Gurgaon, real estate consultant Gurgaon, property dealer Gurgaon, real estate broker near me Gurgaon, broker near me Gurugram, property broker near me Gurgaon, real estate agent near me Gurgaon, real estate broker near Sector 58 Gurgaon, real estate broker near Sector 59 Gurgaon, real estate broker near GCER, real estate broker Golf Course Extension Road, Delhi NCR real estate broker, real estate broker Delhi NCR, NCR property consultant, Delhi NCR property advisor, Noida real estate broker, Greater Noida property broker, Faridabad real estate agent, NCR real estate services, DLF channel partner Gurgaon, Elan channel partner Gurgaon, AIPL channel partner Gurgaon, M3M channel partner Gurgaon, Godrej channel partner Gurgaon, Sobha channel partner Gurgaon, Signature Global channel partner Gurgaon, office leasing Gurgaon, office space for rent Gurgaon, office space sector 44 Gurgaon, Grade A office Udyog Vihar, office space Cyber City Gurgaon, retail leasing Gurgaon, shop for lease Gurgaon, flat for sale Gurgaon, villa for sale Gurgaon, property for sale Gurgaon, property for rent Gurgaon, apartment for sale Gurgaon, 3 BHK flat Sector 65 Gurgaon, 4 BHK flat Golf Course Extension Road, residential property Gurgaon, commercial property Gurgaon, NRI investment services Gurgaon, NRI power of attorney India, NRI home loan India, RERA registered projects Gurgaon, HRERA approved projects, eco-friendly apartments Gurgaon, IGBC certified Gurgaon, smart home Gurgaon, HNI real estate advisory Gurgaon, luxury property advisory Gurgaon, deal structuring Gurgaon, highest ROI property Gurgaon, best sector to invest Gurgaon, Dwarka Expressway investment 2026, LSR Realty services',
+    keywords: 'real estate broker Gurgaon, real estate channel partner Gurgaon, property broker Gurgaon, real estate consultant Gurgaon, property dealer Gurgaon, real estate broker near me Gurgaon, broker near me Gurugram, property broker near me Gurgaon, real estate agent near me Gurgaon, real estate broker near Sector 58 Gurgaon, real estate broker near Sector 59 Gurgaon, real estate broker near GCER, real estate broker Golf Course Extension Road, Delhi NCR real estate broker, real estate broker Delhi NCR, NCR property consultant, Delhi NCR property advisor, Noida real estate broker, Greater Noida property broker, Faridabad real estate agent, NCR real estate services, DLF channel partner Gurgaon, Elan channel partner Gurgaon, AIPL channel partner Gurgaon, M3M channel partner Gurgaon, Godrej channel partner Gurgaon, Sobha channel partner Gurgaon, Signature Global channel partner Gurgaon, office leasing Gurgaon, office space for rent Gurgaon, office space sector 44 Gurgaon, Grade A office Udyog Vihar, office space Cyber City Gurgaon, retail leasing Gurgaon, shop for lease Gurgaon, flat for sale Gurgaon, villa for sale Gurgaon, property for sale Gurgaon, property for rent Gurgaon, apartment for sale Gurgaon, 3 BHK flat Sector 65 Gurgaon, 4 BHK flat Golf Course Extension Road, residential property Gurgaon, commercial property Gurgaon, NRI investment services Gurgaon, NRI power of attorney India, NRI home loan India, RERA registered projects Gurgaon, HRERA approved projects, eco-friendly apartments Gurgaon, IGBC certified Gurgaon, smart home Gurgaon, HNI real estate advisory Gurgaon, luxury property advisory Gurgaon, deal structuring Gurgaon, highest ROI property Gurgaon, best sector to invest Gurgaon, Dwarka Expressway investment 2026, LSR Realty services, office space Golf Course Road Gurgaon, office space Golf Course Extension Road Gurgaon, office space GCER Gurgaon, office space Cyber City Gurgaon, office space Udyog Vihar Gurgaon, office space Dwarka Expressway Gurgaon, office space Southern Peripheral Road Gurgaon, office space MG Road Gurgaon, office space NH 48 Gurgaon, office space Sohna Road Gurgaon, looking for office space Gurgaon, find office space Gurgaon, office space near me Gurgaon, 500 sqft office space Gurgaon, 1000 sqft office space Gurgaon, 2000 sqft office space Gurgaon, 3000 sqft office space Gurgaon, 5000 sqft office space Gurgaon, 10000 sqft office space Gurgaon, 15000 sqft office space Gurgaon, 25000 sqft office space Gurgaon, 50000 sqft office space Gurgaon, small office space for rent Gurgaon, medium office space Gurgaon, large office space Gurgaon, office campus Gurgaon, Grade A office space per sqft Gurgaon, office rent per sqft Golf Course Road, office rent per sqft GCER, office rent per sqft Cyber City, office space for 10 people Gurgaon, office space for 50 people Gurgaon, office space for 100 people Gurgaon, retail space Golf Course Extension Road Gurgaon, retail space Nirvana Country Gurgaon, retail space Sohna Road Gurgaon, high street retail Gurgaon, 500 sqft retail space Gurgaon, 1000 sqft retail space Gurgaon, 2000 sqft retail space Gurgaon, shop for lease Golf Course Extension Road, shop for lease Gurgaon, F&B space for lease Gurgaon, restaurant space for lease Gurgaon, commercial space for lease Gurgaon',
     breadcrumbs: [HOME, { name: 'Our Services', url: `${SITE_URL}/services` }],
     structuredData: [servicesSchema, {
       '@context': 'https://schema.org',
@@ -284,6 +284,89 @@ const staticRoutes = [
           '@type': 'Question',
           name: 'Does LSR Realty provide real estate services in Delhi NCR outside Gurgaon?',
           acceptedAnswer: { '@type': 'Answer', text: 'Yes. While LSR Realty\'s primary base is Gurgaon (Golf Course Extension Road, Golf Course Road, Dwarka Expressway), the firm advises HNI and NRI investors across the Delhi NCR region including South Delhi, Noida, Greater Noida, Faridabad, and Ghaziabad. For Delhi NCR real estate advisory — residential investment, office leasing, or portfolio strategy — contact LSR Realty at +91 8448660019 or marketing@lsrrealty.com.' },
+        },
+        // ── Corridor-specific office leasing FAQs ──────────────────────────────
+        {
+          '@type': 'Question',
+          name: 'I am looking for office space on Golf Course Road Gurgaon — what options are available?',
+          acceptedAnswer: { '@type': 'Answer', text: 'Golf Course Road (Sectors 42–44 and 56–57, Gurugram) is Gurgaon\'s most established Grade A commercial corridor. Office options on Golf Course Road include AIPL Masterpiece (6,000–40,000 sqft, various floors available), Godrej GCR (premium corporate floors), and Vatika First India Place on adjacent MG Road. Grade A rents on Golf Course Road range from ₹120 to ₹180 per sqft per month. LSR Realty is an authorised advisor for all these properties and can shortlist options matched to your size, budget, and move-in timeline. Contact +91 8448660019 or marketing@lsrrealty.com.' },
+        },
+        {
+          '@type': 'Question',
+          name: 'I am looking for office space on Golf Course Extension Road Gurgaon — what are my options?',
+          acceptedAnswer: { '@type': 'Answer', text: 'Golf Course Extension Road (GCER, Sectors 58–70, Gurugram) has Gurgaon\'s most active Grade A office market. Available options through LSR Realty include AIPL Business Club (Sector 62), AIPL Statement (24,000–30,000 sqft floor plates, Sector 66), AIPL Autograph (25,000–50,000 sqft floor plates, Sector 66 — among the largest on GCER), AIPL Signature (Sector 65), Magnum Global Park (Sector 58 — LSR Realty\'s own base), Elan Empire (Sector 66, mixed-use retail/office/F&B), and Vatika Professional Point (GCER/Sohna Road junction). Rents range from ₹70 to ₹130 per sqft per month. Contact LSR Realty at +91 8448660019 for verified current availability and floor plans.' },
+        },
+        {
+          '@type': 'Question',
+          name: 'I am looking for office space in Cyber City Gurgaon — how do I find options?',
+          acceptedAnswer: { '@type': 'Answer', text: 'Cyber City (DLF Cyber City, Sectors 24–25, Gurugram) is Gurgaon\'s premier Grade A office district, home to global MNCs including Google, Microsoft, Accenture, and Deloitte. Most Cyber City office stock is owned by DLF and leased directly or through sub-lease from existing corporate tenants. Grade A rents in Cyber City range from ₹150 to ₹250 per sqft per month — the highest in Gurgaon. LSR Realty advises corporate tenants on Cyber City office requirements and can connect you with verified options across available floors and sub-leases. Contact +91 8448660019.' },
+        },
+        {
+          '@type': 'Question',
+          name: 'I am looking for office space in Udyog Vihar Gurgaon — what is available?',
+          acceptedAnswer: { '@type': 'Answer', text: 'Udyog Vihar (Phases 1–6, NH 8, Gurugram) is Gurgaon\'s largest corporate and IT estate, hosting American Express, IBM, Mphasis, and hundreds of tech and BPO companies. Offices here range from older IT campus formats to newer multi-storey commercial buildings. Rents in Udyog Vihar are ₹60 to ₹110 per sqft per month, making it one of Gurgaon\'s most affordable Grade A corridors. LSR Realty advises on Udyog Vihar office leasing and can source options matched to your size and budget. Contact +91 8448660019 or marketing@lsrrealty.com.' },
+        },
+        {
+          '@type': 'Question',
+          name: 'I am looking for office space on Dwarka Expressway Gurgaon — what are the best options?',
+          acceptedAnswer: { '@type': 'Answer', text: 'Dwarka Expressway (Sectors 82–113, Gurugram) is an emerging commercial corridor with direct metro connectivity and airport proximity. The flagship option is Vatika INXT City Centre (Sector 83, NH 48) — a Grade A building adjacent to Hyatt Regency within a 550-acre township, with floor plates of 16,000–26,000 sqft and a 25-minute signal-free drive to IGI Airport. Rents on Dwarka Expressway range from ₹60 to ₹90 per sqft per month. LSR Realty is an authorised Vatika advisor for this corridor. Contact +91 8448660019 for availability and lease terms.' },
+        },
+        {
+          '@type': 'Question',
+          name: 'I am looking for office space on Southern Peripheral Road Gurgaon',
+          acceptedAnswer: { '@type': 'Answer', text: 'Southern Peripheral Road (SPR, Sectors 70–80, Gurugram) is an emerging premium corridor with large campus-format Grade A offices. DLF Corporate Greens (Sector 74A, SPR) is a flagship LEED-certified campus with large floor plates hosting global MNC headquarters, and is accessible from both NH 48 and Dwarka Expressway. Rents on SPR range from ₹80 to ₹120 per sqft per month. LSR Realty is an authorised DLF channel partner and advises on SPR office leasing. Contact +91 8448660019.' },
+        },
+        {
+          '@type': 'Question',
+          name: 'I am looking for office space on MG Road Gurgaon or near Sikanderpur Metro',
+          acceptedAnswer: { '@type': 'Answer', text: 'MG Road (Mehrauli-Gurgaon Road, Gurugram) has direct Yellow Line metro connectivity at MG Road and Sikanderpur stations, making it one of the most accessible office corridors in Gurgaon. Key options include Vatika First India Place (MG Road, premium Grade A with metro proximity) and several towers in the DLF Phase 2 and Sikanderpur commercial cluster. Rents on MG Road range from ₹100 to ₹170 per sqft per month. Contact LSR Realty at +91 8448660019 for current floor availability.' },
+        },
+        {
+          '@type': 'Question',
+          name: 'I am looking for office space near NH 48 or the Delhi-Jaipur Highway in Gurgaon',
+          acceptedAnswer: { '@type': 'Answer', text: 'NH 48 (National Highway 48, Gurugram) has major commercial nodes at Udyog Vihar, Cyber City, and Sector 16. Vatika One On One (Sector 16, NH 48) is a flagship Grade A standalone tower adjacent to The Westin Hotel, 16 km from IGI Airport on a signal-free drive — ideal for companies needing frequent air connectivity or international client visibility. Rents on the NH 48 corridor range from ₹70 to ₹130 per sqft per month. Contact LSR Realty at +91 8448660019.' },
+        },
+        // ── Size-based office leasing FAQs ─────────────────────────────────────
+        {
+          '@type': 'Question',
+          name: 'How much office space do I need per employee in Gurgaon?',
+          acceptedAnswer: { '@type': 'Answer', text: 'Standard space planning norms for Grade A offices in Gurgaon: 80–120 sqft of carpet area per seat in a standard layout; 60–80 sqft per seat in a dense open-plan layout. Add 20–25% for meeting rooms, server rooms, breakout areas, and reception. Super built-up area (SBA) quoted by developers is typically 1.35–1.6× carpet area. Quick estimates: 10 people → 1,000–1,500 sqft SBA; 25 people → 2,500–3,500 sqft SBA; 50 people → 5,000–7,000 sqft SBA; 100 people → 10,000–13,000 sqft SBA. Contact LSR Realty at +91 8448660019 for a workspace brief and shortlist.' },
+        },
+        {
+          '@type': 'Question',
+          name: 'Where can I find 500 to 2000 sqft office space for lease in Gurgaon?',
+          acceptedAnswer: { '@type': 'Answer', text: 'Small office spaces (500–2,000 sqft, suitable for 5–25 people) are available across Gurgaon\'s Grade A corridors. Options through LSR Realty include AIPL Business Club (Sector 62, GCER), Magnum Global Park (Sector 58, GCER), Vatika Business Park (Sohna Road), and select floors on Golf Course Road. Rents for small suites range from ₹60 to ₹170 per sqft per month depending on corridor and building. Contact LSR Realty at +91 8448660019 for a verified current shortlist in your preferred location.' },
+        },
+        {
+          '@type': 'Question',
+          name: 'Where can I find 2000 to 5000 sqft office space for rent in Gurgaon?',
+          acceptedAnswer: { '@type': 'Answer', text: 'Mid-sized offices (2,000–5,000 sqft, 25–65 people) are well catered across Gurgaon\'s Grade A corridors. Options through LSR Realty include AIPL Signature (Sector 65, GCER), AIPL Business Club (Sector 62, GCER), Magnum Global Park (Sector 58, GCER), Vatika One On One (Sector 16, NH 48), Vatika First India Place (MG Road), and select DLF and AIPL towers on Golf Course Road. Rents range from ₹70 to ₹180 per sqft per month. Contact LSR Realty at +91 8448660019 — we can shortlist 3–5 matched options same-day.' },
+        },
+        {
+          '@type': 'Question',
+          name: 'Where can I find 5000 to 15000 sqft office space in Gurgaon?',
+          acceptedAnswer: { '@type': 'Answer', text: 'Large office spaces (5,000–15,000 sqft, 65–190 people) are available in Grade A buildings across GCER, Cyber City, and SPR. Options through LSR Realty include AIPL Statement (Sector 66, GCER — 24,000 sqft floor plates, subdivided), DLF Corporate Greens (Sector 74A, SPR — LEED campus floors), Vatika INXT City Centre (Sector 83, Dwarka Expressway — 16,000–26,000 sqft floors), and select Cyber City buildings via sub-lease. Contact LSR Realty at +91 8448660019 for a full market survey across all corridors.' },
+        },
+        {
+          '@type': 'Question',
+          name: 'Where can I find 15000 to 50000 sqft or more office space or a corporate campus in Gurgaon?',
+          acceptedAnswer: { '@type': 'Answer', text: 'Large enterprise and campus offices (15,000–50,000+ sqft, 200+ people) are concentrated on GCER, SPR, and Dwarka Expressway. AIPL Autograph (Sector 66, GCER) offers among the largest floor plates on GCER at 25,000–50,000 sqft per floor. DLF Corporate Greens (Sector 74A, SPR) is a flagship LEED-certified MNC campus. Vatika INXT City Centre (Sector 83, NH 48) allows multi-floor occupation. For bespoke large-format requirements, LSR Realty coordinates across all Gurgaon Grade A developers. Contact +91 8448660019 or marketing@lsrrealty.com.' },
+        },
+        // ── Retail space leasing FAQs ───────────────────────────────────────────
+        {
+          '@type': 'Question',
+          name: 'I am looking for retail space on Golf Course Extension Road Gurgaon — what options are available?',
+          acceptedAnswer: { '@type': 'Answer', text: 'Prime retail leasing options on Golf Course Extension Road (Sectors 58–70, Gurugram) include AIPL Joy Street (high-street retail, GCER — 400 to 3,000 sqft units), AIPL Joy Central (Sector 65 — premium retail and F&B destination), AIPL Joy Square (Sector 63A — high-street retail and F&B), and Elan Empire (Sector 66 — mixed-use retail, office, and F&B, 2 minutes from Sohna Road). The GCER corridor serves a dense premium residential and corporate catchment of 300,000+ residents in Sectors 57–70. LSR Realty is an authorised AIPL and Elan advisor for all these properties. Contact +91 8448660019.' },
+        },
+        {
+          '@type': 'Question',
+          name: 'I am looking for retail space in Nirvana Country or Sector 50 Gurgaon',
+          acceptedAnswer: { '@type': 'Answer', text: 'Nirvana Country (Sector 50, Sohna Road, Gurugram) is served by Elan Paradise — a premium retail and entertainment destination by Elan Group within the township. Elan Paradise offers retail, F&B, entertainment, and commercial units catering to the high-income residential catchment of Nirvana Country, South City 2, and surrounding Sohna Road sectors (47–52). Unit sizes start from 400 sqft. LSR Realty is an authorised Elan channel partner for Elan Paradise. Contact +91 8448660019 or marketing@lsrrealty.com for current unit availability and lease terms.' },
+        },
+        {
+          '@type': 'Question',
+          name: 'What is the rent for retail space in Gurgaon in 2026?',
+          acceptedAnswer: { '@type': 'Answer', text: 'Retail lease rents in Gurgaon (2026): Golf Course Extension Road (prime high-street, Sectors 62–66): ₹150–₹350 per sqft per month; Golf Course Road and MG Road: ₹200–₹500 per sqft per month; Sohna Road (Nirvana Country, South City catchment): ₹80–₹150 per sqft per month; Dwarka Expressway (Vatika India Next, Sector 83): ₹70–₹120 per sqft per month. Mall retail and revenue-share formats carry different base rent plus CAM structures. Contact LSR Realty at +91 8448660019 for current pricing and available units across all corridors.' },
         },
       ],
     }, {
