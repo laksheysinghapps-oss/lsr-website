@@ -117,7 +117,7 @@ function renderRoute({ route, title, description, image, keywords, ogType, struc
         xpath: ['/html/head/title', '/html/head/meta[@name="description"]/@content'],
       },
       isPartOf: { '@type': 'WebSite', '@id': `${SITE_URL}/#website` },
-      dateModified: '2026-11-27',
+      dateModified: '2026-11-30',
     });
   }
 
@@ -226,6 +226,7 @@ const staticRoutes = [
       publisher: { '@type': 'Organization', name: 'LSR Realty', url: SITE_URL, logo: { '@type': 'ImageObject', url: `${SITE_URL}/images/Logo2.png` } },
       inLanguage: 'en-IN',
       about: [{ '@type': 'City', name: 'Gurugram' }, { '@type': 'City', name: 'Gurgaon' }],
+      dateModified: '2026-11-30',
       hasPart: BLOG_POSTS.filter(p => p.published).map(p => ({
         '@type': 'BlogPosting',
         headline: p.title,
@@ -407,7 +408,7 @@ const staticRoutes = [
         containedInPlace: { '@type': 'State', name: 'Haryana', containedInPlace: { '@type': 'Country', name: 'India' } },
       },
       publisher: { '@type': 'Organization', name: 'LSR Realty', url: SITE_URL },
-      dateModified: '2026-11-27',
+      dateModified: '2026-11-30',
     }, {
       '@context': 'https://schema.org',
       '@type': 'FAQPage',
@@ -488,7 +489,7 @@ const staticRoutes = [
         title: 'Leasing Manager — Commercial & Retail Real Estate',
         description: 'LSR Realty is looking for an experienced Leasing Manager to drive commercial and retail leasing across office spaces, retail outlets, high streets, malls, and mixed-use developments in Gurgaon.',
         datePosted: '2026-11-27',
-        validThrough: '2026-12-31',
+        validThrough: '2027-03-31',
         employmentType: 'FULL_TIME',
         hiringOrganization: { '@type': 'Organization', name: 'LSR Realty', sameAs: SITE_URL, logo: `${SITE_URL}/images/Logo2.png` },
         jobLocation: { '@type': 'Place', address: { '@type': 'PostalAddress', streetAddress: '911, Magnum Global Park, Sector 58', addressLocality: 'Gurugram', addressRegion: 'Haryana', postalCode: '122098', addressCountry: 'IN' } },
@@ -505,7 +506,7 @@ const staticRoutes = [
         title: 'Sales Telecaller Intern — Real Estate',
         description: 'We are looking for enthusiastic Sales Telecaller Interns to join LSR Realty\'s Real Estate Sales Team in Gurgaon. The role involves lead generation, scheduling site visits, and supporting the sales team.',
         datePosted: '2026-11-27',
-        validThrough: '2026-12-31',
+        validThrough: '2027-03-31',
         employmentType: 'INTERN',
         hiringOrganization: { '@type': 'Organization', name: 'LSR Realty', sameAs: SITE_URL, logo: `${SITE_URL}/images/Logo2.png` },
         jobLocation: { '@type': 'Place', address: { '@type': 'PostalAddress', streetAddress: '911, Magnum Global Park, Sector 58', addressLocality: 'Gurugram', addressRegion: 'Haryana', postalCode: '122098', addressCountry: 'IN' } },
@@ -519,7 +520,7 @@ const staticRoutes = [
         title: 'Sales Runner — Real Estate',
         description: 'We are looking for an energetic Sales Runner to support LSR Realty\'s sales team in Gurgaon by managing site visits, client coordination, lead follow-ups, and on-ground sales activities.',
         datePosted: '2026-11-27',
-        validThrough: '2026-12-31',
+        validThrough: '2027-03-31',
         employmentType: 'FULL_TIME',
         hiringOrganization: { '@type': 'Organization', name: 'LSR Realty', sameAs: SITE_URL, logo: `${SITE_URL}/images/Logo2.png` },
         jobLocation: { '@type': 'Place', address: { '@type': 'PostalAddress', streetAddress: '911, Magnum Global Park, Sector 58', addressLocality: 'Gurugram', addressRegion: 'Haryana', postalCode: '122098', addressCountry: 'IN' } },
@@ -676,7 +677,7 @@ const staticRoutes = [
       speakable: { '@type': 'SpeakableSpecification', xpath: ['/html/head/title', '/html/head/meta[@name="description"]/@content'] },
       description: 'Detailed tracker for the Gurgaon Master Plan 2041 by GMDA (Gurugram Metropolitan Development Authority). Covers status update, population projection of 55 lakh, new sector development, metro corridors and investment implications.',
       url: `${SITE_URL}/gurgaon-master-plan-2041`,
-      dateModified: '2026-11-27',
+      dateModified: '2026-11-30',
       significantLink: [`${SITE_URL}/maps/gurgaon-manesar-master-plan`, `${SITE_URL}/blog/gurgaon-manesar-master-plan-2031-explained`, `${SITE_URL}/contact`],
       publisher: { '@type': 'Organization', name: 'LSR Realty', url: SITE_URL, logo: `${SITE_URL}/images/Logo2.png` },
       author: { '@type': 'Organization', name: 'LSR Realty', url: SITE_URL },
@@ -720,7 +721,7 @@ const staticRoutes = [
         {
           '@type': 'Question',
           name: 'When will the Gurgaon Master Plan 2041 be released?',
-          acceptedAnswer: { '@type': 'Answer', text: 'As of mid-2026, the Gurgaon Master Plan 2041 has not been finalised or officially notified by the Haryana government. GMDA is preparing the draft plan. Until it is formally notified, the existing Gurgaon Manesar Master Plan 2031 remains the operative legal document for all land use, RERA registrations, and development approvals in Gurugram.' },
+          acceptedAnswer: { '@type': 'Answer', text: 'As of November 2026, the Gurgaon Master Plan 2041 has not been finalised or officially notified by the Haryana government. GMDA is preparing the draft plan. Until it is formally notified, the existing Gurgaon Manesar Master Plan 2031 remains the operative legal document for all land use, RERA registrations, and development approvals in Gurugram.' },
         },
         {
           '@type': 'Question',
@@ -2028,7 +2029,7 @@ for (const sector of SECTOR_MAPS) {
     publisher: { '@type': 'Organization', name: 'LSR Realty', url: SITE_URL },
     mapType: isMasterPlan ? 'https://schema.org/ZoningMap' : 'https://schema.org/UrbanMap',
     license: 'https://dtcpharyana.gov.in/',
-    dateModified: '2026-11-27',
+    dateModified: '2026-11-30',
     potentialAction: {
       '@type': 'DownloadAction',
       name: isMasterPlan ? 'Download Gurgaon Master Plan 2031 Map' : `Download ${sector.name} Layout Map`,
@@ -2232,6 +2233,15 @@ const BLOG_SIGNIFICANT_LINKS = {
   ],
 };
 
+// Explicit dateModified for published posts — signals content freshness to Google without
+// touching constants.tsx (which would affect frontend rendering).
+const BLOG_DATE_MODIFIED = {
+  'golf-course-extension-road-vs-golf-course-road-gurgaon': '2026-11-30',
+  'gurgaon-manesar-master-plan-2031-explained': '2026-11-30',
+  'nri-real-estate-buying-guide-gurgaon': '2026-11-30',
+  'dlf-arbour-vs-dlf-privana-gurgaon': '2026-11-30',
+};
+
 for (const post of publishedPosts) {
   const postDescription = post.metaDescription || post.excerpt;
   const postImage = post.image?.startsWith('http') ? post.image : `${SITE_URL}${post.image}`;
@@ -2248,7 +2258,7 @@ for (const post of publishedPosts) {
     speakable: { '@type': 'SpeakableSpecification', xpath: ['/html/head/title', '/html/head/meta[@name="description"]/@content'] },
     image: postImage,
     datePublished: isoDate,
-    dateModified: post.dateModifiedISO || isoDate,
+    dateModified: BLOG_DATE_MODIFIED[post.id] || post.dateModifiedISO || isoDate,
     author: {
       '@type': 'Organization',
       name: 'LSR Realty Advisory Team',
