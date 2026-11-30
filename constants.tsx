@@ -559,7 +559,7 @@ export const PROJECTS: Project[] = [
     priceRange: 'Price on Request',
     pricePerSqFt: 'Price on Request',
     sizeRange: 'Multiple Sizes Available',
-    possessionDate: 'Under Construction',
+    possessionDate: 'Ready to Occupy',
     type: 'Retail Shopping Arcade',
     status: 'Available for Sale',
     category: 'Investment',
@@ -569,16 +569,16 @@ export const PROJECTS: Project[] = [
     developer: 'DLF Limited',
     rera: 'RC/REP/HARERA/GGM/537/269/2022/12',
     landArea: '200 m Frontage on 60m Road',
-    description: "Gardencity Arcade is a premium retail investment opportunity by DLF in the heart of Sector 92, DLF Gardencity, Gurugram. Designed as a low rise shopping arcade to maximise footfall, it features a commanding 200 metre frontage on a 60 metre wide road and is positioned to serve a rapidly growing catchment of 15,000+ families in the neighbourhood. With limited inventory of optimally sized built up shops, 100% power backup, multi tier security, and DLF's hallmark construction quality, this arcade is ideal for mid to high end retail occupiers across apparel, home décor, electronics, and food & beverage, offering investors a captive, under served consumer base and strong rental income potential.",
+    description: "DLF Gardencity Arcade is a premium first-floor retail investment by DLF in Sector 92, DLF Gardencity, Gurugram. LSR Realty has exclusive inventory of 18 ready-to-occupy retail shops on the First Floor, ranging from 229 to 691 sq.ft. carpet area (490 to 1,475 sq.ft. super area), ideal for apparel, food & beverage, services, and lifestyle retail. Positioned within a 15,000-family captive catchment and fronting a 60-metre wide road with 200 metres of uninterrupted retail frontage, these shops offer investors a rare combination of DLF brand assurance, strong footfall fundamentals, and a highly under-served neighbourhood retail demand.",
     mapQuery: 'Gardencity+Arcade+Sector+92+DLF+Gardencity+Gurugram',
-    highlights: ['DLF Developed, Trusted Brand Assurance', 'RERA Registered, RC/REP/HARERA/GGM/537/269/2022/12', '200m Frontage on 60m Wide Road', 'Low Rise Design, Maximum Footfall', 'Captive Catchment: 15,000+ Families', 'Limited Inventory, Exclusive Retail Investment'],
-    amenities: ['100% Power Backup', 'Multi Tier Security', 'Wide Internal Roads', 'Ample Parking', 'DLF Quality Construction', 'Landscaped Surroundings'],
+    highlights: ['18 First-Floor Shops — Exclusive LSR Inventory', 'Carpet Area: 229 to 691 Sq. Ft.', 'DLF Developed — RERA Registered', '200m Frontage on 60m Wide Road', 'Captive Catchment: 15,000+ Families', 'Ready to Occupy — Immediate Registration'],
+    amenities: ['100% Power Backup', 'Multi Tier Security', 'Wide Internal Roads', 'Ample Parking', 'Escalator & Lift Access', 'DLF Quality Construction', 'Landscaped Surroundings'],
     unitMix: [
-      { type: 'Ground Floor Retail Shop', size: 'Multiple Sizes', price: 'Price on Request' },
-      { type: 'Upper Floor Retail / F&B', size: 'Multiple Sizes', price: 'Price on Request' },
-      { type: 'Supermarket Space', size: 'Large Format', price: 'Price on Request' }
+      { type: 'Small Retail Shop', size: '229 to 396 Sq. Ft. (Carpet)', price: 'Price on Request' },
+      { type: 'Mid-Size Retail Shop', size: '350 to 554 Sq. Ft. (Carpet)', price: 'Price on Request' },
+      { type: 'Large Retail Shop', size: '618 to 691 Sq. Ft. (Carpet)', price: 'Price on Request' }
     ],
-    locationAdvantage: ['Sector 92, DLF Gardencity, Gurugram', 'NH 48 to 8 km', 'Dwarka Expressway (NPR), 7 km', 'IGI Airport, 36 km', 'IMT Manesar & DLF Corporate Greens, Nearby', 'Proposed Metro Line, Under Planning']
+    locationAdvantage: ['Sector 92, DLF Gardencity, Gurugram', 'NH 48 (Delhi–Jaipur Highway), 8 km', 'Dwarka Expressway (NPR), 7 km', 'IGI Airport, 36 km', 'IMT Manesar & DLF Corporate Greens, Nearby', 'Proposed Metro Line Under Planning']
   },
   {
     id: 'landmark-one',
