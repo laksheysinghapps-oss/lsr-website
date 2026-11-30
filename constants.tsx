@@ -1249,6 +1249,33 @@ export const PROJECTS: Project[] = [
     locationAdvantage: ['Sector 66, Golf Course Extension Road, Gurugram', '2 Minutes from Sohna Road', '5 Minutes from NH 8', 'Easy connectivity to IGI Airport & Golf Course Road', 'Dense premium residential catchment in Sector 66']
   },
   {
+    id: 'dlf-gardencity-arcade',
+    name: 'DLF Gardencity Arcade',
+    location: 'Sector 92, Gurugram',
+    priceRange: 'Price on Request',
+    pricePerSqFt: 'Price on Request',
+    sizeRange: 'Multiple Sizes Available',
+    possessionDate: 'Ready to Occupy',
+    type: 'Neighbourhood Retail Shop',
+    status: 'Available for Lease',
+    category: 'Leasing',
+    subCategory: 'Commercial',
+    segment: 'Retail',
+    image: '/images/gardencity-arcade.jpg',
+    developer: 'DLF Limited',
+    rera: 'RERA-GRG-PROJ-980-2021',
+    landArea: 'Available on Request',
+    description: "DLF Gardencity Arcade is a thriving neighbourhood retail destination within the prestigious DLF Gardencity township in Sector 92, New Gurugram, designed to serve a captive residential community of 15,000 families and counting. Offering ground-floor retail shops of 306 and 464 Sq. Ft., it is ideal for F&B, convenience retail, services, and lifestyle brands seeking a stable, high-footfall address in one of Gurugram's fastest-growing township corridors.",
+    mapQuery: 'DLF+Gardencity+Arcade+Sector+92+Gurugram',
+    highlights: ['Within DLF Gardencity Township', 'Captive Catchment of 15,000 Families', 'Ground-Floor Retail Shops', '306 Sq. Ft. & 464 Sq. Ft. Units', 'RERA Registered Project', 'New Gurugram Growth Corridor'],
+    amenities: ['100% Power Backup', 'Ample Surface Parking', '24x7 Security', 'Dedicated Retail Frontage', 'Wide Internal Roads', 'Proximity to DLF Residences'],
+    unitMix: [
+      { type: 'Retail Shop', size: '306 Sq. Ft.', price: 'Price on Request' },
+      { type: 'Retail Shop', size: '464 Sq. Ft.', price: 'Price on Request' }
+    ],
+    locationAdvantage: ['Sector 92, New Gurugram', 'Within DLF Gardencity integrated township', 'NH-48 (Delhi-Jaipur Highway) in under 10 minutes', 'Upcoming Dwarka Expressway metro connectivity', 'Close to Sector 90-93 premium residential belt']
+  },
+  {
     id: 'aipl-masterpiece',
     name: 'AIPL Masterpiece',
     location: 'Golf Course Road, Gurugram',
