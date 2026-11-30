@@ -569,9 +569,9 @@ export const PROJECTS: Project[] = [
     developer: 'DLF Limited',
     rera: 'RC/REP/HARERA/GGM/537/269/2022/12',
     landArea: '200 m Frontage on 60m Road',
-    description: "DLF Gardencity Arcade is a premium first-floor retail investment by DLF in Sector 92, DLF Gardencity, Gurugram. LSR Realty has exclusive inventory of 18 ready-to-occupy retail shops on the First Floor, ranging from 229 to 691 sq.ft. carpet area (490 to 1,475 sq.ft. super area), ideal for apparel, food & beverage, services, and lifestyle retail. Positioned within a 15,000-family captive catchment and fronting a 60-metre wide road with 200 metres of uninterrupted retail frontage, these shops offer investors a rare combination of DLF brand assurance, strong footfall fundamentals, and a highly under-served neighbourhood retail demand.",
+    description: "DLF Gardencity Arcade is a premium first-floor retail investment by DLF in Sector 92, DLF Gardencity, Gurugram. LSR Realty holds exclusive inventory of ready-to-occupy retail shops on the First Floor, ranging from 229 to 691 sq.ft. carpet area (490 to 1,475 sq.ft. super area), ideal for apparel, food & beverage, services, and lifestyle retail. Positioned within a 15,000-family captive catchment and fronting a 60-metre wide road with 200 metres of uninterrupted retail frontage, these shops offer investors a rare combination of DLF brand assurance, strong footfall fundamentals, and a highly under-served neighbourhood retail demand.",
     mapQuery: 'Gardencity+Arcade+Sector+92+DLF+Gardencity+Gurugram',
-    highlights: ['18 First-Floor Shops — Exclusive LSR Inventory', 'Carpet Area: 229 to 691 Sq. Ft.', 'DLF Developed — RERA Registered', '200m Frontage on 60m Wide Road', 'Captive Catchment: 15,000+ Families', 'Ready to Occupy — Immediate Registration'],
+    highlights: ['First-Floor Shops — Exclusive LSR Inventory', 'Carpet Area: 229 to 691 Sq. Ft.', 'DLF Developed — RERA Registered', '200m Frontage on 60m Wide Road', 'Captive Catchment: 15,000+ Families', 'Ready to Occupy — Immediate Registration'],
     amenities: ['100% Power Backup', 'Multi Tier Security', 'Wide Internal Roads', 'Ample Parking', 'Escalator & Lift Access', 'DLF Quality Construction', 'Landscaped Surroundings'],
     unitMix: [
       { type: 'Small Retail Shop', size: '229 to 396 Sq. Ft. (Carpet)', price: 'Price on Request' },
