@@ -117,7 +117,7 @@ function renderRoute({ route, title, description, image, keywords, ogType, struc
         xpath: ['/html/head/title', '/html/head/meta[@name="description"]/@content'],
       },
       isPartOf: { '@type': 'WebSite', '@id': `${SITE_URL}/#website` },
-      dateModified: '2026-11-30',
+      dateModified: '2026-12-01',
     });
   }
 
@@ -226,7 +226,7 @@ const staticRoutes = [
       publisher: { '@type': 'Organization', name: 'LSR Realty', url: SITE_URL, logo: { '@type': 'ImageObject', url: `${SITE_URL}/images/Logo2.png` } },
       inLanguage: 'en-IN',
       about: [{ '@type': 'City', name: 'Gurugram' }, { '@type': 'City', name: 'Gurgaon' }],
-      dateModified: '2026-11-30',
+      dateModified: '2026-12-01',
       hasPart: BLOG_POSTS.filter(p => p.published).map(p => ({
         '@type': 'BlogPosting',
         headline: p.title,
@@ -616,7 +616,7 @@ const staticRoutes = [
         containedInPlace: { '@type': 'State', name: 'Haryana', containedInPlace: { '@type': 'Country', name: 'India' } },
       },
       publisher: { '@type': 'Organization', name: 'LSR Realty', url: SITE_URL },
-      dateModified: '2026-11-30',
+      dateModified: '2026-12-01',
     }, {
       '@context': 'https://schema.org',
       '@type': 'FAQPage',
@@ -885,7 +885,7 @@ const staticRoutes = [
       speakable: { '@type': 'SpeakableSpecification', xpath: ['/html/head/title', '/html/head/meta[@name="description"]/@content'] },
       description: 'Detailed tracker for the Gurgaon Master Plan 2041 by GMDA (Gurugram Metropolitan Development Authority). Covers status update, population projection of 55 lakh, new sector development, metro corridors and investment implications.',
       url: `${SITE_URL}/gurgaon-master-plan-2041`,
-      dateModified: '2026-11-30',
+      dateModified: '2026-12-01',
       significantLink: [`${SITE_URL}/maps/gurgaon-manesar-master-plan`, `${SITE_URL}/blog/gurgaon-manesar-master-plan-2031-explained`, `${SITE_URL}/contact`],
       publisher: { '@type': 'Organization', name: 'LSR Realty', url: SITE_URL, logo: `${SITE_URL}/images/Logo2.png` },
       author: { '@type': 'Organization', name: 'LSR Realty', url: SITE_URL },
@@ -1221,6 +1221,46 @@ const NEARBY_PROJECT_KEYWORDS = {
   'magnum-one-invest': [
     'projects in Sector 37 Faridabad', 'investment in Faridabad commercial property',
     'Magnum One commercial investment Faridabad', 'property investment Faridabad',
+  ],
+  // ─── Golf Course Road Sector 53 ───────────────────────────────────────────
+  'augusta-point': [
+    'projects in Sector 53 Gurgaon', 'Golf Course Road Grade A office',
+    'BTS office Golf Course Road Gurgaon', 'Tapasya One Sector 53',
+    'Palm Spring Plaza Sector 54', 'office space near Sector 53-54 Metro Gurgaon',
+    'Augusta Point Golf Course Road lease', 'Welldone Group commercial Gurgaon',
+  ],
+  'tapasya-one': [
+    'projects in Sector 53 Gurgaon', 'LEED Gold office Golf Course Road',
+    'Augusta Point Sector 53', 'Palm Spring Plaza Sector 54',
+    'bare shell office Golf Course Road Gurgaon', 'twin tower commercial Gurgaon',
+    'Tapasya One Gurgaon office', 'RERA commercial Sector 53 Gurgaon',
+  ],
+  // ─── Golf Course Road Sector 54 ───────────────────────────────────────────
+  'palm-spring-plaza': [
+    'projects in Sector 54 Gurgaon', 'Golf Course Road furnished office',
+    'Emaar MGF commercial Sector 54', 'Augusta Point Sector 53',
+    'Ocus Technopolis Sector 54', 'fully furnished office Golf Course Road Gurgaon',
+    'move-in-ready office Gurgaon', 'Palm Spring Plaza Sector 54 Gurgaon',
+  ],
+  'ocus-technopolis': [
+    'projects in Sector 54 Gurgaon', 'Golf Course Road premium office',
+    'Palm Spring Plaza Sector 54', 'Augusta Point Sector 53',
+    'plug-and-play office Golf Course Road', 'Ocus Technopolis Gurgaon',
+    'furnished office Sector 54 Gurgaon', '84-foot atrium office Gurgaon',
+  ],
+  // ─── Golf Course Road Sector 56 ───────────────────────────────────────────
+  'baani-the-address-one': [
+    'projects in Sector 56 Gurgaon', 'Golf Course Road office Sector 56',
+    'Baani Group commercial Gurgaon', 'flexible office Golf Course Road',
+    'furnished bare shell office Golf Course Road', 'Baani The Address One Gurgaon',
+    'office space 1400 sqft Gurgaon', 'Golf Course Road small office lease',
+  ],
+  // ─── MG Road Gurgaon ──────────────────────────────────────────────────────
+  'vipul-plaza': [
+    'projects on MG Road Gurgaon', 'MG Road office space Gurgaon',
+    'Vatika First India Place MG Road', 'Vipul Group commercial Gurgaon',
+    'bare shell office MG Road Gurgaon', 'office space near Sikanderpur Metro',
+    'Vipul Plaza MG Road lease', 'office available 2027 Gurgaon',
   ],
 };
 
@@ -1620,6 +1660,65 @@ const PROJECT_FAQ_SCHEMAS = {
       { '@type': 'Question', name: 'What is AIPL Masterpiece in Gurgaon?', acceptedAnswer: { '@type': 'Answer', text: 'AIPL Masterpiece is a premium Grade A commercial office development by AIPL on Golf Course Road, Gurugram. Located in Gurgaon\'s established commercial district, it offers office spaces of 6,000 to 40,000 sqft and is ready to occupy, targeting corporate tenants seeking Golf Course Road prestige with excellent metro and road connectivity.' } },
       { '@type': 'Question', name: 'How do I lease office space in AIPL Masterpiece Golf Course Road?', acceptedAnswer: { '@type': 'Answer', text: 'Contact LSR Realty at +91 8448660019 or email marketing@lsrrealty.com to enquire about office leasing in AIPL Masterpiece, Golf Course Road, Gurugram. LSR Realty is an authorised AIPL advisor and can provide available floor details, current lease rents per sqft, lock-in period terms, and handover conditions.' } },
       { '@type': 'Question', name: 'Is AIPL Masterpiece on Golf Course Road a good investment in Gurgaon?', acceptedAnswer: { '@type': 'Answer', text: 'AIPL Masterpiece on Golf Course Road, Gurugram benefits from one of Gurgaon\'s most prestigious office addresses with strong metro connectivity, proximity to luxury hospitality, and a blue-chip tenant ecosystem. Golf Course Road Grade A offices have historically commanded strong rental yields and capital appreciation. Contact LSR Realty at +91 8448660019 for current investment pricing.' } },
+    ],
+  },
+  'augusta-point': {
+    '@context': 'https://schema.org',
+    '@type': 'FAQPage',
+    mainEntity: [
+      { '@type': 'Question', name: 'What is Augusta Point in Gurgaon?', acceptedAnswer: { '@type': 'Answer', text: 'Augusta Point is a premium Grade A commercial building by Welldone Group on Golf Course Road, Sector 53, Gurugram. It offers 15,000 Sq. Ft. of BTS (Built-to-Suit) office space for mid-to-large corporates seeking a high-specification, customised workspace on Gurugram\'s most prestigious office corridor, located 300 metres from the Sector 53-54 Rapid Metro Station. LSR Realty is an authorised leasing advisor.' } },
+      { '@type': 'Question', name: 'How do I lease office space in Augusta Point Golf Course Road?', acceptedAnswer: { '@type': 'Answer', text: 'LSR Realty is an authorised leasing advisor for Augusta Point, Golf Course Road, Sector 53, Gurugram. Contact us at +91 8448660019 or email marketing@lsrrealty.com for available space details, BTS build-out options, current lease pricing, and lease terms.' } },
+      { '@type': 'Question', name: 'How far is Augusta Point from the metro station?', acceptedAnswer: { '@type': 'Answer', text: 'Augusta Point on Golf Course Road, Sector 53, Gurugram is 300 metres from the Sector 53-54 Rapid Metro Station. This makes it one of the best metro-connected Grade A office addresses on Golf Course Road, ideal for corporate tenants requiring easy employee access from across Gurugram and Delhi.' } },
+      { '@type': 'Question', name: 'What is the size of office space available in Augusta Point?', acceptedAnswer: { '@type': 'Answer', text: 'Augusta Point, Sector 53, Golf Course Road, Gurugram offers 15,000 Sq. Ft. of BTS (Built-to-Suit) office space. The space is designed for immediate fitout access and allows customisation to the tenant\'s specific workplace requirements. Contact LSR Realty at +91 8448660019 for space configuration details and availability confirmation.' } },
+    ],
+  },
+  'tapasya-one': {
+    '@context': 'https://schema.org',
+    '@type': 'FAQPage',
+    mainEntity: [
+      { '@type': 'Question', name: 'What is Tapasya One in Gurgaon?', acceptedAnswer: { '@type': 'Answer', text: 'Tapasya One is a LEED Gold certified twin-tower commercial development by Tapasya Projects Ltd. on Golf Course Road, Sector 53, Gurugram. It offers 20,000 Sq. Ft. of bare shell office space immediately available, with Sector 53-54 Rapid Metro access and proximity to DLF Phase 5\'s corporate ecosystem. LSR Realty is an authorised leasing advisor.' } },
+      { '@type': 'Question', name: 'How do I lease office space in Tapasya One Golf Course Road?', acceptedAnswer: { '@type': 'Answer', text: 'LSR Realty is an authorised leasing advisor for Tapasya One, Golf Course Road, Sector 53, Gurugram. Call +91 8448660019 or email marketing@lsrrealty.com for available floor details, bare shell specifications, current lease rents, and lease terms.' } },
+      { '@type': 'Question', name: 'What is the RERA number of Tapasya One Gurgaon?', acceptedAnswer: { '@type': 'Answer', text: 'Tapasya One is registered under RERA-GRG-PROJ-301-2019 with HARERA (Haryana Real Estate Regulatory Authority). Project details can be verified on the HRERA portal at harerait.org.in. Contact LSR Realty at +91 8448660019 for verified compliance details.' } },
+      { '@type': 'Question', name: 'Is Tapasya One LEED certified?', acceptedAnswer: { '@type': 'Answer', text: 'Yes. Tapasya One in Sector 53, Golf Course Road, Gurugram is LEED Gold certified, reflecting high standards of energy efficiency, water conservation, and indoor environmental quality. Many MNCs and technology firms prefer or require LEED-certified office buildings for sustainability reporting and employee wellness mandates.' } },
+    ],
+  },
+  'palm-spring-plaza': {
+    '@context': 'https://schema.org',
+    '@type': 'FAQPage',
+    mainEntity: [
+      { '@type': 'Question', name: 'What is Palm Spring Plaza in Gurgaon?', acceptedAnswer: { '@type': 'Answer', text: 'Palm Spring Plaza is a 16-floor premium commercial development by Emaar MGF on Golf Course Road, Sector 54, Gurugram, 200 metres from the Sector 53-54 Rapid Metro Station. It offers fully furnished office spaces from 2,700 to 15,000 Sq. Ft. — ideal for start-ups, boutique firms, and larger corporates seeking a move-in-ready, Grade A address on Gurugram\'s premier office corridor. LSR Realty is an authorised leasing advisor.' } },
+      { '@type': 'Question', name: 'How do I lease office space in Palm Spring Plaza Golf Course Road?', acceptedAnswer: { '@type': 'Answer', text: 'Contact LSR Realty at +91 8448660019 or email marketing@lsrrealty.com for office leasing in Palm Spring Plaza, Golf Course Road, Sector 54, Gurugram. LSR Realty can provide available unit sizes, furnished office specifications, current lease rents, and move-in timeline.' } },
+      { '@type': 'Question', name: 'What sizes of office space are available in Palm Spring Plaza?', acceptedAnswer: { '@type': 'Answer', text: 'Palm Spring Plaza in Sector 54, Golf Course Road, Gurugram offers fully furnished offices in three size ranges: small suites of 2,700 to 5,000 Sq. Ft. (ideal for 30–60 person teams), mid-size offices of 5,000 to 10,000 Sq. Ft. (60–120 people), and large offices of 10,000 to 15,000 Sq. Ft. (120–180 people). All options are move-in-ready. Contact LSR Realty at +91 8448660019.' } },
+      { '@type': 'Question', name: 'Is Palm Spring Plaza near a metro station?', acceptedAnswer: { '@type': 'Answer', text: 'Yes. Palm Spring Plaza on Golf Course Road, Sector 54, Gurugram is 200 metres from the Sector 53-54 Rapid Metro Station — one of the shortest metro walks of any Grade A office building on Golf Course Road. This exceptional metro proximity is a key advantage for employee commuting from across Gurugram and Delhi.' } },
+    ],
+  },
+  'ocus-technopolis': {
+    '@context': 'https://schema.org',
+    '@type': 'FAQPage',
+    mainEntity: [
+      { '@type': 'Question', name: 'What is Ocus Technopolis in Gurgaon?', acceptedAnswer: { '@type': 'Answer', text: 'Ocus Technopolis is a distinguished Grade A commercial landmark by Ocus Skyscrapers Realty on Golf Course Road, Sector 54, Gurugram. It features a dramatic 84-foot high atrium and offers fully furnished, plug-and-play office spaces. With 9,400 Sq. Ft. immediately available, it is ideal for technology, finance, and professional services firms seeking an iconic corporate address in central Gurugram. LSR Realty is an authorised leasing advisor.' } },
+      { '@type': 'Question', name: 'How do I lease office space in Ocus Technopolis Golf Course Road?', acceptedAnswer: { '@type': 'Answer', text: 'Contact LSR Realty at +91 8448660019 or email marketing@lsrrealty.com for office leasing in Ocus Technopolis, Golf Course Road, Sector 54, Gurugram. LSR Realty can provide available unit details, furnished specifications, current asking rent, and immediate move-in confirmation.' } },
+      { '@type': 'Question', name: 'What makes Ocus Technopolis unique on Golf Course Road Gurgaon?', acceptedAnswer: { '@type': 'Answer', text: 'Ocus Technopolis stands out on Golf Course Road for its architectural statement — an 84-foot high atrium creating a dramatic lobby rarely seen in Gurgaon\'s office market. Combined with fully furnished, plug-and-play readiness and 0.5 km proximity to Sector 53-54 Rapid Metro Station, it is an iconic Grade A address for businesses where corporate presence and client impressions matter. Contact LSR Realty at +91 8448660019.' } },
+    ],
+  },
+  'baani-the-address-one': {
+    '@context': 'https://schema.org',
+    '@type': 'FAQPage',
+    mainEntity: [
+      { '@type': 'Question', name: 'What is Baani The Address One in Gurgaon?', acceptedAnswer: { '@type': 'Answer', text: 'Baani The Address One is a premium commercial development by Baani Group on Golf Course Road, Sector 56, Gurugram. It offers 2,50,000 Sq. Ft. of Grade A office space in flexible unit sizes from 1,400 to 15,000 Sq. Ft., available in both furnished and bare shell configurations, catering to start-ups, boutique firms, and large enterprises seeking a credible Golf Course Road address at competitive pricing. LSR Realty is an authorised leasing advisor.' } },
+      { '@type': 'Question', name: 'How do I lease office space in Baani The Address One Gurgaon?', acceptedAnswer: { '@type': 'Answer', text: 'LSR Realty is an authorised leasing advisor for Baani The Address One, Golf Course Road, Sector 56, Gurugram. Call +91 8448660019 or email marketing@lsrrealty.com for available unit sizes, furnished or bare shell configurations, current lease rents, and lease terms.' } },
+      { '@type': 'Question', name: 'What sizes of office space are available in Baani The Address One?', acceptedAnswer: { '@type': 'Answer', text: 'Baani The Address One in Sector 56, Golf Course Road, Gurugram offers flexible office sizes: furnished suites of 1,400 to 5,000 Sq. Ft. (15–60 people), mid-size offices of 5,000 to 10,000 Sq. Ft. (60–120 people), and large bare shell floors of 10,000 to 15,000 Sq. Ft. (120–180 people). The flexibility between furnished and bare shell is a key advantage. Contact LSR Realty at +91 8448660019.' } },
+      { '@type': 'Question', name: 'Why choose Baani The Address One on Golf Course Road Sector 56?', acceptedAnswer: { '@type': 'Answer', text: 'Baani The Address One on Golf Course Road, Sector 56, Gurugram provides a Golf Course Road corporate address with flexible unit sizes (1,400 to 15,000 Sq. Ft.) and a choice between furnished or bare shell configurations — rare flexibility for a Grade A building. The 2,50,000 Sq. Ft. complex with food court, ATM, and retail offers a full-service office environment. Contact LSR Realty at +91 8448660019 for a comparison with other Golf Course Road options.' } },
+    ],
+  },
+  'vipul-plaza': {
+    '@context': 'https://schema.org',
+    '@type': 'FAQPage',
+    mainEntity: [
+      { '@type': 'Question', name: 'What is Vipul Plaza in Gurgaon?', acceptedAnswer: { '@type': 'Answer', text: 'Vipul Plaza is a well-established commercial complex by Vipul Group on MG Road, Gurugram, across 3 acres. It offers 5,000 Sq. Ft. of bare shell office space available from January 2027, providing an accessible corporate address on one of Gurugram\'s oldest and most connected commercial corridors, steps from MG Road and Sikanderpur metro stations.' } },
+      { '@type': 'Question', name: 'How do I lease office space in Vipul Plaza MG Road Gurgaon?', acceptedAnswer: { '@type': 'Answer', text: 'Contact LSR Realty at +91 8448660019 or email marketing@lsrrealty.com for office leasing in Vipul Plaza, MG Road, Gurugram. LSR Realty can provide available space details, bare shell specifications, current asking rent, and January 2027 availability confirmation.' } },
+      { '@type': 'Question', name: 'Is Vipul Plaza near a metro station?', acceptedAnswer: { '@type': 'Answer', text: 'Yes. Vipul Plaza on MG Road, Gurugram is steps from both the MG Road Metro Station and Sikanderpur Metro Station on the Yellow Line — directly connecting to Delhi. This makes it one of the most metro-accessible office addresses in Gurgaon, ideal for companies with employees commuting from Delhi and across NCR.' } },
+      { '@type': 'Question', name: 'When will office space be available in Vipul Plaza MG Road?', acceptedAnswer: { '@type': 'Answer', text: 'Office space at Vipul Plaza, MG Road, Gurugram is available from January 2027. The 5,000 Sq. Ft. bare shell space suits companies planning their office relocation in advance. Contact LSR Realty at +91 8448660019 or marketing@lsrrealty.com to register interest and lock in terms ahead of availability.' } },
     ],
   },
 };
