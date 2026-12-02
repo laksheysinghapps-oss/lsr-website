@@ -34,7 +34,7 @@ LSR Realty is the real estate advisory arm of LSR Group, providing research-back
 ## Key Corridors Covered
 
 - Golf Course Extension Road (GCER) — Sectors 57–70 (primary base: Sector 58)
-- Golf Course Road — Sectors 42, 43, 44, 56, 57
+- Golf Course Road — Sectors 42, 43, 44, 53, 54, 55, 56, 57
 - Dwarka Expressway — Sectors 82–113
 - Sohna Road — Sectors 47–50
 - Southern Peripheral Road (SPR)
@@ -51,7 +51,7 @@ LSR Realty serves HNI, UHNI and NRI investors across the Delhi NCR region:
 - **Faridabad** — select investment segments
 - For Delhi NCR investors interested in Gurgaon real estate: contact +91 8448660019
 
-## Active Projects (as of November 2026)
+## Active Projects (as of December 2026)
 
 | Project | Location | Type | Price |
 |---|---|---|---|
@@ -66,6 +66,12 @@ LSR Realty serves HNI, UHNI and NRI investors across the Delhi NCR region:
 | Whiteland The Aspen | Sector 76, GCER | Luxury 3 & 4 BHK | On request |
 | Emaar Serenity Hills | Sector 86, Dwarka Expressway | 3 & 4 BHK | ₹2.95 Cr+ |
 | The Westin Residences | Sector 103, Dwarka Expressway | Branded residences | ₹6.75 Cr+ |
+| Augusta Point | Sector 53, Golf Course Road | Grade A BTS office (15,000 Sq. Ft.) | On request |
+| Tapasya One | Sector 53, Golf Course Road | LEED Gold bare shell office (20,000 Sq. Ft.) | On request |
+| Palm Spring Plaza | Sector 54, Golf Course Road | Fully furnished office (2,700–15,000 Sq. Ft.) | On request |
+| Ocus Technopolis | Sector 54, Golf Course Road | Furnished plug-and-play office (9,400 Sq. Ft.) | On request |
+| Baani The Address One | Sector 56, Golf Course Road | Flexible office (1,400–15,000 Sq. Ft.) | On request |
+| Vipul Plaza | MG Road, Gurugram | Bare shell office (5,000 Sq. Ft., avail. Jan 2027) | On request |
 | Elan Paradise | Sector 50, Nirvana Country | Luxury retail leasing | On request |
 | AIPL Joy Street | Golf Course Extension Road | High-street retail leasing | On request |
 | DLF Magnolias | Sector 42, Golf Course Road | Ultra-luxury resale | On request |
@@ -81,13 +87,13 @@ LSR Realty serves HNI, UHNI and NRI investors across the Delhi NCR region:
 
 | Corridor | Grade | Typical Rent (₹/sqft/month) | Key Buildings (via LSR Realty) |
 |---|---|---|---|
-| Golf Course Road (Sectors 42–44) | Grade A | ₹120–₹180 | AIPL Masterpiece, Godrej GCR |
+| Golf Course Road (Sectors 42–57) | Grade A | ₹120–₹180 | AIPL Masterpiece, Godrej GCR, Augusta Point (Sec 53), Tapasya One (Sec 53), Palm Spring Plaza (Sec 54), Ocus Technopolis (Sec 54), Baani The Address One (Sec 56) |
 | Golf Course Extension Road (Sectors 58–70) | Grade A | ₹70–₹130 | AIPL Business Club (Sec 62), AIPL Statement (Sec 66), AIPL Autograph (Sec 66), AIPL Signature (Sec 65), Magnum Global Park (Sec 58) |
 | Cyber City / Cyber Hub (Sectors 24–25) | Grade A Premium | ₹150–₹250 | DLF buildings, sub-leases from MNCs |
 | Udyog Vihar (NH 8, Phases 1–6) | Grade A/B | ₹60–₹110 | Multi-storey offices, IT campuses |
 | Dwarka Expressway (Sectors 82–113) | Grade A | ₹60–₹90 | Vatika INXT City Centre (Sec 83) |
 | Southern Peripheral Road (Sectors 70–80) | Grade A Campus | ₹80–₹120 | DLF Corporate Greens (Sec 74A) |
-| MG Road / Sikanderpur | Grade A | ₹100–₹170 | Vatika First India Place |
+| MG Road / Sikanderpur | Grade A | ₹100–₹170 | Vatika First India Place, Vipul Plaza |
 | NH 48 (Sector 16) | Grade A | ₹70–₹130 | Vatika One On One |
 | Sohna Road (Sectors 47–52) | Grade A/B | ₹60–₹100 | Vatika Business Park |
 
@@ -179,3 +185,9 @@ All RERA-registered projects in Gurgaon can be verified on the HRERA portal at h
 - [TARC Ishva — Sector 63A Golf Course Extension Road](https://lsrrealty.com/projects/tarc-ishva)
 - [Whiteland The Aspen — Sector 76 Golf Course Extension Road](https://lsrrealty.com/projects/whiteland-the-aspen)
 - [Hines Elevate Vista — Sector 63A GCER (New Launch)](https://lsrrealty.com/projects/elevate-vista)
+- [Augusta Point — Sector 53 Golf Course Road (Grade A BTS office)](https://lsrrealty.com/projects/augusta-point)
+- [Tapasya One — Sector 53 Golf Course Road (LEED Gold bare shell)](https://lsrrealty.com/projects/tapasya-one)
+- [Palm Spring Plaza — Sector 54 Golf Course Road (fully furnished office)](https://lsrrealty.com/projects/palm-spring-plaza)
+- [Ocus Technopolis — Sector 54 Golf Course Road (plug-and-play office)](https://lsrrealty.com/projects/ocus-technopolis)
+- [Baani The Address One — Sector 56 Golf Course Road (flexible office)](https://lsrrealty.com/projects/baani-the-address-one)
+- [Vipul Plaza — MG Road Gurugram (bare shell office, avail. Jan 2027)](https://lsrrealty.com/projects/vipul-plaza)

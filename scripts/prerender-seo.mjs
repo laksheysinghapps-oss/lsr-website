@@ -817,8 +817,21 @@ const staticRoutes = [
           { '@type': 'Place', name: 'Sector 83, Gurugram' },
           { '@type': 'Place', name: 'Sector 86, Gurugram' },
           { '@type': 'Place', name: 'Sector 103, Gurugram' },
+          { '@type': 'Place', name: 'MG Road, Gurgaon' },
           { '@type': 'Place', name: 'Udyog Vihar, Gurgaon' },
           { '@type': 'Place', name: 'Cyber City, Gurgaon' },
+          { '@type': 'Place', name: 'Sector 50, Gurugram' },
+          { '@type': 'Place', name: 'Sector 53, Gurugram' },
+          { '@type': 'Place', name: 'Sector 54, Gurugram' },
+          { '@type': 'Place', name: 'Sector 55, Gurugram' },
+          { '@type': 'Place', name: 'Sector 56, Gurugram' },
+          { '@type': 'Place', name: 'Sector 70, Gurugram' },
+          { '@type': 'Place', name: 'Sector 74A, Gurugram' },
+          { '@type': 'Place', name: 'Sector 76, Gurugram' },
+          { '@type': 'Place', name: 'Sector 77, Gurugram' },
+          { '@type': 'Place', name: 'Sector 84, Gurugram' },
+          { '@type': 'Place', name: 'Sector 88, Gurugram' },
+          { '@type': 'Place', name: 'Sector 92, Gurugram' },
         ],
         aggregateRating: {
           '@type': 'AggregateRating',
@@ -1175,6 +1188,7 @@ const NEARBY_PROJECT_KEYWORDS = {
     'DLF Cybercity Gurgaon', 'Vatika One On One Sector 16',
     'Grade A office MG Road Gurgaon', 'office space near IFFCO Chowk Gurgaon',
     'Vatika First India Place vs Vatika Business Park',
+    'Vipul Plaza MG Road Gurgaon', 'MG Road vs Golf Course Road office Gurgaon',
   ],
   'vatika-one-on-one': [
     'projects in Sector 16 Gurgaon', 'NH 48 office space Gurgaon',
@@ -1192,6 +1206,8 @@ const NEARBY_PROJECT_KEYWORDS = {
     'DLF Corporate Greens Sector 74A', 'AIPL Masterpiece Golf Course Road',
     'DLF The Magnolias Golf Course Road', 'Vatika First India Place MG Road',
     'Grade A office DLF Cyber City Gurgaon', 'DLF office campus Gurgaon',
+    'Augusta Point Golf Course Road Sector 53', 'Ocus Technopolis Sector 54',
+    'Golf Course Road vs Cyber City Gurgaon office',
   ],
   // ─── Golf Course Road ─────────────────────────────────────────────────────
   'godrej-gcr': [
@@ -1199,6 +1215,8 @@ const NEARBY_PROJECT_KEYWORDS = {
     'DLF The Magnolias Golf Course Road', 'AIPL Masterpiece Golf Course Road',
     'luxury apartments Golf Course Road Gurgaon', 'Godrej projects Gurgaon',
     'Golf Course Road premium residential', 'Godrej GCR vs DLF Magnolias',
+    'Augusta Point Sector 53', 'Tapasya One Sector 53', 'Palm Spring Plaza Sector 54',
+    'Golf Course Road Sector 53 54 56 property',
   ],
   'dlf-magnolias': [
     'projects on Golf Course Road Gurgaon', 'ultra luxury Golf Course Road',
@@ -1206,12 +1224,16 @@ const NEARBY_PROJECT_KEYWORDS = {
     'DLF Arbour Sector 63', 'DLF Privana South Sector 76',
     'ultra luxury apartments Golf Course Road Gurgaon', 'DLF ultra luxury Gurgaon',
     'DLF Magnolias price resale', 'DLF Magnolias vs DLF Arbour',
+    'Augusta Point Golf Course Road office', 'Tapasya One Sector 53 office',
+    'Golf Course Road Sector 53 54 56 Gurgaon',
   ],
   'aipl-masterpiece': [
     'projects on Golf Course Road Gurgaon', 'Golf Course Road office',
     'DLF The Magnolias Golf Course Road', 'Godrej GCR Golf Course Road',
     'DLF Cybercity Gurgaon', 'Grade A office Golf Course Road Gurgaon',
     'AIPL office Gurgaon', 'AIPL Masterpiece vs DLF Cybercity',
+    'Augusta Point Sector 53 Golf Course Road', 'Tapasya One Sector 53',
+    'Palm Spring Plaza Sector 54', 'Baani The Address One Sector 56',
   ],
   // ─── Faridabad ────────────────────────────────────────────────────────────
   'magnum-one-lease': [
@@ -2365,7 +2387,7 @@ for (const sector of SECTOR_MAPS) {
     publisher: { '@type': 'Organization', name: 'LSR Realty', url: SITE_URL },
     mapType: isMasterPlan ? 'https://schema.org/ZoningMap' : 'https://schema.org/UrbanMap',
     license: 'https://dtcpharyana.gov.in/',
-    dateModified: '2026-11-30',
+    dateModified: '2026-12-02',
     potentialAction: {
       '@type': 'DownloadAction',
       name: isMasterPlan ? 'Download Gurgaon Master Plan 2031 Map' : `Download ${sector.name} Layout Map`,
