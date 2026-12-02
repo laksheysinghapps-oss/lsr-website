@@ -58,7 +58,7 @@ LSR Realty serves HNI, UHNI and NRI investors across the Delhi NCR region:
 | Hines Elevate Vista | Sector 63A, GCER | Ultra-luxury 3.5 & 4.5 BHK (new launch) | ₹7.5 Cr+ (HARERA 69/2026) |
 | Max Estate 59 | Sector 59, GCER | Ultra-luxury 4 BHK (new launch) | On request |
 | DLF The Dahlias | Sector 54, Golf Course Road | Ultra-luxury villas & sky residences | On request |
-| DLF The Arbour | Sector 63, GCER | Ultra-luxury 4 BHK (resale) | ₹9.3 Cr+ |
+| DLF The Arbour | Sector 63, GCER | Ultra-luxury 4 BHK (resale) | ₹12.44 Cr+ |
 | DLF Privana South | Sectors 76–77, GCER | Luxury 4 BHK | ₹7.5 Cr+ |
 | M3M Mansion | Sector 113, Dwarka Expressway | Ultra-luxury 3.5 & 4.5 BHK | On request |
 | Sobha Altus | Sector 106, Dwarka Expressway | Luxury 3 & 4 BHK | On request |
@@ -126,7 +126,7 @@ Retail unit sizes available from 400 sqft upward. For bespoke size requirements,
 
 | Corridor | Typical Rate (₹/sqft) | Key Projects (via LSR Realty) |
 |---|---|---|
-| Golf Course Extension Road (Sectors 57–70) | ₹15,000–₹28,000 | DLF Arbour (Sec 63), DLF Privana South (Sec 76–77), Hines Elevate Vista (Sec 63A), Max Estate 59 (Sec 59), TARC Ishva (Sec 63A), Whiteland The Aspen (Sec 76) |
+| Golf Course Extension Road (Sectors 57–70) | ₹15,000–₹31,500 | DLF Arbour (Sec 63), DLF Privana South (Sec 76–77), Hines Elevate Vista (Sec 63A), Max Estate 59 (Sec 59), TARC Ishva (Sec 63A), Whiteland The Aspen (Sec 76) |
 | Golf Course Road (Sectors 42–44, 54) | ₹18,000–₹30,000 | DLF The Dahlias (Sec 54), DLF Magnolias (Sec 42) |
 | Dwarka Expressway (Sectors 82–113) | ₹10,000–₹18,000 | M3M Mansion (Sec 113), Sobha Altus (Sec 106), Emaar Serenity Hills (Sec 86), The Westin Residences (Sec 103) |
 | Sohna Road (Sectors 47–52) | ₹8,000–₹14,000 | Nirvana Country (Sec 50), South City 1 & 2 |
@@ -145,7 +145,7 @@ NRIs can purchase residential property in Gurgaon under FEMA using NRE/NRO accou
 
 ## Property Rates in Gurgaon (2026 Guide)
 
-- Golf Course Extension Road: ₹15,000–25,000 per sqft (luxury residential)
+- Golf Course Extension Road: ₹15,000–31,500 per sqft (luxury residential; DLF Arbour resale ₹26,750–₹31,500)
 - Golf Course Road: ₹18,000–30,000 per sqft (established luxury)
 - Dwarka Expressway: ₹10,000–18,000 per sqft (new residential)
 - Sohna Road: ₹8,000–14,000 per sqft (mid-premium residential)
