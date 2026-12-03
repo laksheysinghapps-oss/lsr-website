@@ -1005,11 +1005,18 @@ const NEARBY_PROJECT_KEYWORDS = {
     'retail space near Sector 63 Gurgaon',
   ],
   'elevate-vista': [
+    'Hines Elevate Vista', 'Hines Elevate Vista price', 'Hines Elevate Vista Sector 63A',
+    'Hines Elevate Vista floor plan', 'Hines Elevate Vista brochure', 'Hines Elevate Vista review',
+    'Hines Elevate Vista possession date', 'Hines Elevate Vista 3.5 BHK price',
+    'Hines Elevate Vista 4.5 BHK price', 'Hines Conscient Elevate Vista',
+    'Hines real estate Gurgaon', 'Hines India Gurgaon', 'Hines real estate India',
+    'Conscient Hines new launch 2026', 'Sector 63A new launch 2026',
     'projects in Sector 63A Gurgaon', 'Golf Course Extension Road ultra luxury residential',
-    'AIPL Joy Square Sector 63A', 'DLF Arbour Sector 63', 'Max Estate 59 Sector 59',
-    'Hines Conscient Gurgaon', 'ultra luxury 3.5 BHK GCER Gurgaon',
+    'AIPL Joy Square Sector 63A', 'DLF Arbour Sector 63', 'TARC Ishva Sector 63A',
+    'Max Estate 59 Sector 59', 'Hines Conscient Gurgaon', 'ultra luxury 3.5 BHK GCER Gurgaon',
     'ultra luxury 4.5 BHK Golf Course Extension Road', 'Hines Elevate Vista vs DLF Arbour',
-    'new ultra luxury launch Sector 63A Gurgaon', 'HARERA 69 of 2026',
+    'new ultra luxury launch Sector 63A Gurgaon 2026', 'HARERA 69 of 2026',
+    '3.5 BHK corner residence Gurgaon', '4.5 BHK sky residence Gurgaon',
   ],
   // ─── GCER Sector 65 ───────────────────────────────────────────────────────
   'aipl-joy-central': [
