@@ -1313,6 +1313,11 @@ const NEARBY_PROJECT_KEYWORDS = {
     'Augusta Point Sector 53 office', 'DLF ultra luxury villas Gurgaon',
     'DLF The Dahlias vs DLF The Camellias', 'Golf Course Road ultra luxury 2026',
     'DLF sky residences Gurgaon', 'luxury villa Sector 54 Golf Course Road',
+    'DLF The Dahlias price', 'DLF The Dahlias Sector 54 price',
+    'DLF The Dahlias possession', 'DLF The Dahlias review',
+    'DLF The Dahlias 2026', 'DLF The Dahlias brochure',
+    'DLF Dahlias Golf Course Road', 'DLF new ultra luxury launch 2026',
+    'DLF The Dahlias channel partner', 'best DLF project Golf Course Road 2026',
   ],
   // ─── Dwarka Expressway Sector 113 ────────────────────────────────────────
   'm3m-mansion': [
@@ -1321,6 +1326,10 @@ const NEARBY_PROJECT_KEYWORDS = {
     'The Westin Residences Sector 103', 'Emaar Serenity Hills Sector 86',
     'luxury 3.5 BHK Dwarka Expressway Gurgaon', '4.5 BHK Sector 113 Gurgaon',
     'M3M Mansion vs Sobha Altus', 'airport facing apartment Gurgaon',
+    'M3M Mansion price', 'M3M Mansion Sector 113 price', 'M3M Mansion possession',
+    'M3M Mansion brochure', 'M3M Mansion review 2026', 'M3M ultra luxury Gurgaon',
+    'M3M Mansion vs M3M Golf Estate', 'best M3M project Dwarka Expressway',
+    'ultra luxury Sector 113 Gurgaon 2026', 'M3M new launch Dwarka Expressway 2026',
   ],
   // ─── Dwarka Expressway Sector 106 ────────────────────────────────────────
   'sobha-altus': [
@@ -1329,6 +1338,10 @@ const NEARBY_PROJECT_KEYWORDS = {
     'Emaar Serenity Hills Sector 86', 'Dwarka Expressway luxury apartments',
     'Sobha Altus vs M3M Mansion', 'luxury 3 BHK Sector 106 Gurgaon',
     '4 BHK Dwarka Expressway Gurgaon', 'Sobha quality construction Gurgaon',
+    'Sobha Altus price', 'Sobha Altus Sector 106 price', 'Sobha Altus possession',
+    'Sobha Altus brochure', 'Sobha Altus review 2026', 'Sobha Realty Gurgaon',
+    'Sobha Altus floor plan', 'Sobha India Gurgaon project',
+    'best quality apartment Dwarka Expressway 2026', 'Sobha Altus 2026',
   ],
   // ─── GCER Sector 63A ──────────────────────────────────────────────────────
   'tarc-ishva': [
@@ -1337,6 +1350,10 @@ const NEARBY_PROJECT_KEYWORDS = {
     'Max Estate 59 Sector 59', 'AIPL Joy Square Sector 63A',
     'luxury 3 BHK GCER Gurgaon', '4 BHK Golf Course Extension Road Gurgaon',
     'TARC Ishva vs DLF Arbour', 'new luxury launch Sector 63A Gurgaon',
+    'TARC Ishva vs Hines Elevate Vista', 'TARC Ishva 2026', 'TARC Ishva new launch 2026',
+    'ultra luxury 4 BHK Sector 63A 2026', 'best luxury project Sector 63A Gurgaon 2026',
+    'TARC Ishva possession date 2029', 'TARC Ishva RERA number',
+    'TARC India Gurgaon real estate', 'Sector 63A new launch comparison 2026',
   ],
   // ─── GCER Sector 76 ───────────────────────────────────────────────────────
   'whiteland-the-aspen': [
