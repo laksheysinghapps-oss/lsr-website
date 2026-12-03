@@ -832,7 +832,7 @@ const staticRoutes = [
         '@id': `${SITE_URL}/#local-business`,
         name: 'LSR Realty',
         alternateName: ['LSR', 'LSR Realty Gurgaon', 'LSR Realty Advisory', 'LSR Group Real Estate'],
-        description: 'Authorised real estate channel partner and broker in Gurugram. HARERA agent registration: RC/HARERA/GGM/3740/3335/2025/617.',
+        description: 'Authorised real estate channel partner and broker in Gurugram, serving HNI, UHNI and NRI investors across Delhi NCR. HARERA agent registration: RC/HARERA/GGM/3740/3335/2025/617.',
         telephone: '+918448660019',
         email: 'marketing@lsrrealty.com',
         url: SITE_URL,
