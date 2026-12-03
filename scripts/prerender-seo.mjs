@@ -184,9 +184,9 @@ const staticRoutes = [
       '@context': 'https://schema.org',
       '@type': 'AboutPage',
       url: `${SITE_URL}/about`,
-      name: 'About LSR Realty — Institutional Real Estate Advisory, Gurgaon',
+      name: 'About LSR Realty — Institutional Real Estate Advisory, Delhi NCR & Gurgaon',
       speakable: { '@type': 'SpeakableSpecification', xpath: ['/html/head/title', '/html/head/meta[@name="description"]/@content'] },
-      description: 'LSR Realty is the investment advisory arm of LSR Group, bringing institutional-grade, research-backed real estate advisory to HNI, UHNI and NRI investors in Gurgaon.',
+      description: 'LSR Realty is the investment advisory arm of LSR Group, bringing institutional-grade, research-backed real estate advisory to HNI, UHNI and NRI investors across Delhi NCR and Gurgaon.',
       // Reference the canonical entity already defined in index.html — avoids duplicate schemas
       mainEntity: { '@id': `${SITE_URL}/#organization` },
     }, {
@@ -552,9 +552,9 @@ const staticRoutes = [
     structuredData: [{
       '@context': 'https://schema.org',
       '@type': 'CollectionPage',
-      name: 'Gurgaon Real Estate Investment & Leasing Projects — LSR Realty',
+      name: 'Delhi NCR & Gurgaon Real Estate Investment & Leasing Projects — LSR Realty',
       speakable: { '@type': 'SpeakableSpecification', xpath: ['/html/head/title', '/html/head/meta[@name="description"]/@content'] },
-      description: 'Curated portfolio of Gurgaon investment and leasing opportunities including luxury residential, Grade A office and premium retail across all major Gurugram corridors.',
+      description: 'Curated portfolio of Delhi NCR and Gurgaon investment and leasing opportunities including luxury residential, Grade A office and premium retail across all major Gurugram corridors.',
       url: `${SITE_URL}/projects`,
       numberOfItems: PROJECTS.length,
       about: { '@type': 'City', name: 'Gurugram', alternateName: 'Gurgaon' },
