@@ -710,7 +710,7 @@ const staticRoutes = [
         {
           '@type': 'Question',
           name: 'What is the difference between the Gurgaon Master Plan 2031 and Master Plan 2041?',
-          acceptedAnswer: { '@type': 'Answer', text: 'The Gurgaon Manesar Master Plan 2031 is the current operative land-use plan for Gurugram, prepared by DTCP Haryana and legally in force for all RERA registrations, development approvals and property transactions. The Gurgaon Master Plan 2041 is a future plan being prepared by GMDA (Gurugram Metropolitan Development Authority) to accommodate 55 lakh projected population by 2041. As of October 2026, the 2041 plan has not been formally notified — only the 2031 plan is legally binding. LSR Realty tracks the 2041 plan\'s status at lsrrealty.com/gurgaon-master-plan-2041.' },
+          acceptedAnswer: { '@type': 'Answer', text: 'The Gurgaon Manesar Master Plan 2031 is the current operative land-use plan for Gurugram, prepared by DTCP Haryana and legally in force for all RERA registrations, development approvals and property transactions. The Gurgaon Master Plan 2041 is a future plan being prepared by GMDA (Gurugram Metropolitan Development Authority) to accommodate 55 lakh projected population by 2041. As of December 2026, the 2041 plan has not been formally notified — only the 2031 plan is legally binding. LSR Realty tracks the 2041 plan\'s status at lsrrealty.com/gurgaon-master-plan-2041.' },
         },
         {
           '@type': 'Question',
@@ -2153,8 +2153,8 @@ for (const project of PROJECTS) {
       'real estate broker Gurgaon',
       `channel partner ${project.name}`,
       project.category === 'Leasing'
-        ? 'commercial property Gurgaon, Grade A office Gurgaon, retail leasing Gurgaon, pre-leased office Gurgaon'
-        : `luxury property Gurgaon, buy luxury property Gurgaon 2026, property investment ROI Gurgaon, price appreciation Gurgaon`,
+        ? 'commercial property Gurgaon, Grade A office Gurgaon, retail leasing Gurgaon, pre-leased office Gurgaon, commercial property Delhi NCR, office space Delhi NCR, real estate broker Delhi NCR'
+        : `luxury property Gurgaon, buy luxury property Gurgaon 2026, property investment ROI Gurgaon, price appreciation Gurgaon, luxury property Delhi NCR, real estate investment Delhi NCR, NRI property investment Delhi NCR, HNI real estate Delhi NCR`,
       ...(NEARBY_PROJECT_KEYWORDS[project.id] || []),
     ].filter(Boolean).join(', '),
     image: projectImage,
