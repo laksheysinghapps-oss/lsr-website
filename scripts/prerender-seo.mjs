@@ -1845,6 +1845,25 @@ const PROJECT_FAQ_SCHEMAS = {
       { '@type': 'Question', name: 'Is TARC Ishva a good investment on Golf Course Extension Road?', acceptedAnswer: { '@type': 'Answer', text: 'TARC Ishva in Sector 63A is positioned in one of GCER\'s highest-demand premium residential clusters. The 7-acre development with high-rise towers benefits from the strong capital appreciation trend on Golf Course Extension Road and from proximity to Grade A corporate campuses. LSR Realty is an authorised channel partner — contact +91 8448660019 for an investment analysis.' } },
     ],
   },
+  'dlf-magnolias': {
+    '@context': 'https://schema.org',
+    '@type': 'FAQPage',
+    mainEntity: [
+      { '@type': 'Question', name: 'What is DLF Magnolias in Gurgaon?', acceptedAnswer: { '@type': 'Answer', text: 'DLF The Magnolias is an ultra-luxury completed residential project by DLF Limited in Sector 42, Golf Course Road, Gurugram. It is one of the most prestigious residential addresses in NCR, with 5 BHK apartments of approximately 7,000 sqft, 24x7 concierge, and a world-class clubhouse. DLF Magnolias is fully sold out from the developer and all purchases are through the secondary resale market. LSR Realty has access to verified resale inventory — contact +91 8448660019.' } },
+      { '@type': 'Question', name: 'What is the resale price of DLF Magnolias?', acceptedAnswer: { '@type': 'Answer', text: 'DLF Magnolias in Sector 42, Golf Course Road trades in the resale market at approximately ₹30,000 to ₹40,000 per sqft (2026). A 5 BHK of approximately 7,000 sqft is priced between ₹21 crore and ₹28 crore depending on floor, view, and unit condition. DLF Magnolias commands a significant premium due to its trophy-asset status and Golf Course Road address. Contact LSR Realty at +91 8448660019 for verified resale inventory.' } },
+      { '@type': 'Question', name: 'How is DLF Magnolias different from DLF Camellias?', acceptedAnswer: { '@type': 'Answer', text: 'DLF Magnolias (Sector 42, Golf Course Road) is an older DLF ultra-luxury project with 5 BHK apartments of around 7,000 sqft, completed and fully delivered. DLF Camellias (Sector 42, Golf Course Road) is DLF\'s flagship super-luxury project — newer, more amenitised, and priced higher with 4 BHK penthouses starting above ₹30 crore. Both projects are on the same prestigious Golf Course Road corridor. For a detailed comparison, contact LSR Realty at +91 8448660019.' } },
+      { '@type': 'Question', name: 'Is DLF Magnolias a good investment in Gurgaon?', acceptedAnswer: { '@type': 'Answer', text: 'DLF Magnolias in Sector 42, Golf Course Road is a trophy-asset investment. It offers liquidity in the ultra-luxury segment, strong capital preservation, and is a recognised brand among India\'s HNI and UHNI buyers. Capital appreciation is slower than under-construction projects but the product is delivered and ready for immediate use or rental. LSR Realty advises clients on comparative yields between DLF Magnolias and other Golf Course Road assets — contact +91 8448660019.' } },
+    ],
+  },
+  'elan-paradise': {
+    '@context': 'https://schema.org',
+    '@type': 'FAQPage',
+    mainEntity: [
+      { '@type': 'Question', name: 'What is Elan Paradise in Gurgaon?', acceptedAnswer: { '@type': 'Answer', text: 'Elan Paradise is a premium retail and commercial complex in Sector 50, Nirvana Country, Sohna Road, Gurugram. It is a completed project by Elan Group offering ground-floor and upper-floor retail spaces for lease in a high-footfall catchment area serving the Nirvana Country and Sohna Road residential belt. LSR Realty is an authorised leasing advisor for Elan Paradise. Contact +91 8448660019 for current availability and rental rates.' } },
+      { '@type': 'Question', name: 'What is the rent for retail space in Elan Paradise Gurgaon?', acceptedAnswer: { '@type': 'Answer', text: 'Retail space in Elan Paradise, Sector 50, Nirvana Country, Gurgaon is available for lease at approximately ₹80 to ₹150 per sqft per month depending on floor, unit size, and location within the complex. Units range from 400 sqft upward. LSR Realty can share current available inventory, fit-out conditions, and lease terms. Contact +91 8448660019 or marketing@lsrrealty.com.' } },
+      { '@type': 'Question', name: 'Is Elan Paradise suitable for F&B and restaurants?', acceptedAnswer: { '@type': 'Answer', text: 'Yes. Elan Paradise in Sector 50, Nirvana Country has established F&B tenants and is suitable for restaurants, cafes, and food court formats. The captive residential catchment from Nirvana Country and neighboring sectors provides consistent footfall. LSR Realty can advise on unit selection, floor plate, and tenant mix compatibility. Contact +91 8448660019.' } },
+    ],
+  },
   'whiteland-the-aspen': {
     '@context': 'https://schema.org',
     '@type': 'FAQPage',
