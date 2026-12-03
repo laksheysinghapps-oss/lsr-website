@@ -1298,6 +1298,46 @@ const NEARBY_PROJECT_KEYWORDS = {
     'bare shell office MG Road Gurgaon', 'office space near Sikanderpur Metro',
     'Vipul Plaza MG Road lease', 'office available 2027 Gurgaon',
   ],
+  // ─── Golf Course Road Sector 54 (ultra-luxury residential) ───────────────
+  'dlf-the-dahlias': [
+    'DLF ultra luxury Golf Course Road', 'DLF Magnolias Golf Course Road',
+    'DLF The Camellias Sector 42', 'Godrej GCR Golf Course Road',
+    'Augusta Point Sector 53 office', 'DLF ultra luxury villas Gurgaon',
+    'DLF The Dahlias vs DLF The Camellias', 'Golf Course Road ultra luxury 2026',
+    'DLF sky residences Gurgaon', 'luxury villa Sector 54 Golf Course Road',
+  ],
+  // ─── Dwarka Expressway Sector 113 ────────────────────────────────────────
+  'm3m-mansion': [
+    'projects in Sector 113 Gurgaon', 'Dwarka Expressway luxury apartments',
+    'M3M projects Dwarka Expressway', 'Sobha Altus Sector 106',
+    'The Westin Residences Sector 103', 'Emaar Serenity Hills Sector 86',
+    'luxury 3.5 BHK Dwarka Expressway Gurgaon', '4.5 BHK Sector 113 Gurgaon',
+    'M3M Mansion vs Sobha Altus', 'airport facing apartment Gurgaon',
+  ],
+  // ─── Dwarka Expressway Sector 106 ────────────────────────────────────────
+  'sobha-altus': [
+    'projects in Sector 106 Gurgaon', 'Sobha projects Gurgaon',
+    'M3M Mansion Sector 113', 'The Westin Residences Sector 103',
+    'Emaar Serenity Hills Sector 86', 'Dwarka Expressway luxury apartments',
+    'Sobha Altus vs M3M Mansion', 'luxury 3 BHK Sector 106 Gurgaon',
+    '4 BHK Dwarka Expressway Gurgaon', 'Sobha quality construction Gurgaon',
+  ],
+  // ─── GCER Sector 63A ──────────────────────────────────────────────────────
+  'tarc-ishva': [
+    'projects in Sector 63A Gurgaon', 'Golf Course Extension Road ultra luxury',
+    'Hines Elevate Vista Sector 63A', 'DLF Arbour Sector 63',
+    'Max Estate 59 Sector 59', 'AIPL Joy Square Sector 63A',
+    'luxury 3 BHK GCER Gurgaon', '4 BHK Golf Course Extension Road Gurgaon',
+    'TARC Ishva vs DLF Arbour', 'new luxury launch Sector 63A Gurgaon',
+  ],
+  // ─── GCER Sector 76 ───────────────────────────────────────────────────────
+  'whiteland-the-aspen': [
+    'projects in Sector 76 Gurgaon', 'Golf Course Extension Road residential',
+    'DLF Privana South Sector 76', 'Whiteland Corporation Gurgaon',
+    'DLF Arbour Sector 63', 'Max Estate 59 Sector 59',
+    'luxury apartment Sector 76 Gurgaon', '3 BHK 4 BHK Sector 76 Golf Course Extension Road',
+    'Whiteland Aspen vs DLF Privana', 'new residential Sector 76 Gurgaon 2026',
+  ],
 };
 
 // ── Project FAQ schemas — per-project FAQPage for rich snippet eligibility ────
@@ -1755,6 +1795,56 @@ const PROJECT_FAQ_SCHEMAS = {
       { '@type': 'Question', name: 'How do I lease office space in Vipul Plaza MG Road Gurgaon?', acceptedAnswer: { '@type': 'Answer', text: 'Contact LSR Realty at +91 8448660019 or email marketing@lsrrealty.com for office leasing in Vipul Plaza, MG Road, Gurugram. LSR Realty can provide available space details, bare shell specifications, current asking rent, and January 2027 availability confirmation.' } },
       { '@type': 'Question', name: 'Is Vipul Plaza near a metro station?', acceptedAnswer: { '@type': 'Answer', text: 'Yes. Vipul Plaza on MG Road, Gurugram is steps from both the MG Road Metro Station and Sikanderpur Metro Station on the Yellow Line — directly connecting to Delhi. This makes it one of the most metro-accessible office addresses in Gurgaon, ideal for companies with employees commuting from Delhi and across NCR.' } },
       { '@type': 'Question', name: 'When will office space be available in Vipul Plaza MG Road?', acceptedAnswer: { '@type': 'Answer', text: 'Office space at Vipul Plaza, MG Road, Gurugram is available from January 2027. The 5,000 Sq. Ft. bare shell space suits companies planning their office relocation in advance. Contact LSR Realty at +91 8448660019 or marketing@lsrrealty.com to register interest and lock in terms ahead of availability.' } },
+    ],
+  },
+  'dlf-the-dahlias': {
+    '@context': 'https://schema.org',
+    '@type': 'FAQPage',
+    mainEntity: [
+      { '@type': 'Question', name: 'What is DLF The Dahlias in Gurgaon?', acceptedAnswer: { '@type': 'Answer', text: 'DLF The Dahlias is DLF\'s most exclusive ultra-luxury residential project on Golf Course Road, Sector 54, Gurugram — the successor to DLF The Camellias. It offers sky residences and villas with exceptionally large floor plates, targeting India\'s top-tier UHNI buyers. The project is under construction with possession expected in 2031. LSR Realty is an authorised DLF channel partner. Contact +91 8448660019 for verified details.' } },
+      { '@type': 'Question', name: 'What is the price of DLF The Dahlias Sector 54 Gurgaon?', acceptedAnswer: { '@type': 'Answer', text: 'DLF The Dahlias is priced on request and targets UHNI buyers at approximately ₹65,000 per sqft and above, making it one of the highest-priced residential projects in India. Pricing varies by floor, typology, and facing. Contact LSR Realty at +91 8448660019 or marketing@lsrrealty.com for a detailed briefing and verified price sheet.' } },
+      { '@type': 'Question', name: 'How is DLF The Dahlias different from DLF The Camellias?', acceptedAnswer: { '@type': 'Answer', text: 'DLF The Dahlias is designed as the natural successor to DLF The Camellias on Golf Course Road, Sector 54. While The Camellias set the benchmark for ultra-luxury apartments in Gurgaon, The Dahlias is positioned as an even more exclusive offering with sky residences, villas, and an exceptional level of privacy and customisation. Both are on Golf Course Road, one of Gurgaon\'s most prestigious addresses. Contact LSR Realty at +91 8448660019 for a comparison.' } },
+      { '@type': 'Question', name: 'Is DLF The Dahlias a good investment in 2026?', acceptedAnswer: { '@type': 'Answer', text: 'DLF The Dahlias in Sector 54, Golf Course Road, occupies one of Gurgaon\'s most established ultra-luxury micro-markets alongside DLF The Camellias and DLF Magnolias. With DLF\'s unmatched delivery track record and limited inventory, the project offers strong capital appreciation potential for UHNI investors. LSR Realty\'s advisory team can provide an investment analysis. Contact +91 8448660019.' } },
+    ],
+  },
+  'm3m-mansion': {
+    '@context': 'https://schema.org',
+    '@type': 'FAQPage',
+    mainEntity: [
+      { '@type': 'Question', name: 'What is M3M Mansion in Gurgaon?', acceptedAnswer: { '@type': 'Answer', text: 'M3M Mansion is an ultra-luxury residential project by M3M India in Sector 113, Dwarka Expressway, Gurugram. It offers 3.5 and 4.5 BHK residences of 2,080 to 3,125 sqft with a 25-metre high clubhouse, 5-star amenities, and direct Dwarka Expressway metro connectivity. LSR Realty is an authorised M3M channel partner. Contact +91 8448660019 for price sheet and floor plans.' } },
+      { '@type': 'Question', name: 'What is the price of M3M Mansion Sector 113 Gurgaon?', acceptedAnswer: { '@type': 'Answer', text: 'M3M Mansion is priced at approximately ₹22,000 per sqft. A 3.5 BHK of 2,080 sqft starts at ₹3.9 crore and a 4.5 BHK of 3,125 sqft is priced at approximately ₹6.7 crore. The project is under construction in Sector 113, Dwarka Expressway, Gurugram. Contact LSR Realty at +91 8448660019 for the current cost sheet and payment plan.' } },
+      { '@type': 'Question', name: 'When is M3M Mansion possession date?', acceptedAnswer: { '@type': 'Answer', text: 'M3M Mansion in Sector 113, Dwarka Expressway, Gurgaon has a RERA possession date of February 2032, with a target possession of June 2029. The project is under construction. Contact LSR Realty at +91 8448660019 for current construction status and updated timeline.' } },
+      { '@type': 'Question', name: 'Is M3M Mansion Sector 113 a good investment?', acceptedAnswer: { '@type': 'Answer', text: 'M3M Mansion in Sector 113 benefits from Dwarka Expressway\'s rapid appreciation since the expressway\'s inauguration, metro connectivity from Sector 113 Station, proximity to IGI Airport, and M3M India\'s strong delivery track record. The 3.5 and 4.5 BHK configuration targets end-users and long-term investors. Contact LSR Realty at +91 8448660019 for an investment analysis.' } },
+    ],
+  },
+  'sobha-altus': {
+    '@context': 'https://schema.org',
+    '@type': 'FAQPage',
+    mainEntity: [
+      { '@type': 'Question', name: 'What is Sobha Altus in Gurgaon?', acceptedAnswer: { '@type': 'Answer', text: 'Sobha Altus is a luxury residential project by Sobha Limited in Sector 106, Dwarka Expressway, Gurugram. It offers 3, 4 and 5 BHK ultra-luxury residences in a high-rise format with Sobha\'s signature quality construction, fitness-first amenities, and excellent connectivity to Dwarka Expressway and IGI Airport. RERA registration: GGM/828/560/2024/55. LSR Realty is an authorised advisor. Contact +91 8448660019.' } },
+      { '@type': 'Question', name: 'What is the price of Sobha Altus Sector 106 Gurgaon?', acceptedAnswer: { '@type': 'Answer', text: 'Sobha Altus in Sector 106, Dwarka Expressway is priced at ₹22,000 to ₹25,000 per sqft. A 3 BHK starts at approximately ₹6.5 crore and 4 BHK units are priced from ₹8 crore upwards. Contact LSR Realty at +91 8448660019 or marketing@lsrrealty.com for the current cost sheet, floor plans, and payment plan details.' } },
+      { '@type': 'Question', name: 'What is the RERA number of Sobha Altus Gurgaon?', acceptedAnswer: { '@type': 'Answer', text: 'Sobha Altus is registered with HARERA under registration number GGM/828/560/2024/55. The project was registered in May 2024. Buyers can verify project details, escrow compliance, and builder information on the HRERA portal at harerait.org.in.' } },
+      { '@type': 'Question', name: 'Is Sobha Altus on Dwarka Expressway a good investment?', acceptedAnswer: { '@type': 'Answer', text: 'Sobha Altus in Sector 106 is built by Sobha Limited — one of India\'s most quality-conscious developers with a zero-debt model and in-house construction. The Dwarka Expressway corridor\'s continued growth, metro connectivity, and airport proximity give it strong appreciation potential. Contact LSR Realty at +91 8448660019 for a detailed investment analysis.' } },
+    ],
+  },
+  'tarc-ishva': {
+    '@context': 'https://schema.org',
+    '@type': 'FAQPage',
+    mainEntity: [
+      { '@type': 'Question', name: 'What is TARC Ishva in Gurgaon?', acceptedAnswer: { '@type': 'Answer', text: 'TARC Ishva is an ultra-luxury residential project by TARC Limited on a 7-acre site in Sector 63A, Golf Course Extension Road, Gurugram. It offers 3 and 4 BHK residences in high-rise towers with premium lifestyle amenities, targeting HNI buyers seeking a premium GCER address. LSR Realty is an authorised channel partner. Contact +91 8448660019 for details.' } },
+      { '@type': 'Question', name: 'What is the price of TARC Ishva Sector 63A Gurgaon?', acceptedAnswer: { '@type': 'Answer', text: 'TARC Ishva in Sector 63A, Golf Course Extension Road is priced at approximately ₹7.7 crore to ₹10.48 crore for 3 and 4 BHK configurations. The project is under construction with possession expected in 2029. Contact LSR Realty at +91 8448660019 for the current cost sheet and floor plans.' } },
+      { '@type': 'Question', name: 'Where exactly is TARC Ishva Sector 63A located?', acceptedAnswer: { '@type': 'Answer', text: 'TARC Ishva is located in Sector 63A, Golf Course Extension Road, Gurugram — in one of GCER\'s most active luxury micro-markets, near Hines Elevate Vista, DLF Arbour (Sector 63), and AIPL Joy Square. The location offers strong infrastructure, good metro access, and proximity to schools, hospitals, and corporate campuses on GCER.' } },
+      { '@type': 'Question', name: 'Is TARC Ishva a good investment on Golf Course Extension Road?', acceptedAnswer: { '@type': 'Answer', text: 'TARC Ishva in Sector 63A is positioned in one of GCER\'s highest-demand premium residential clusters. The 7-acre development with high-rise towers benefits from the strong capital appreciation trend on Golf Course Extension Road and from proximity to Grade A corporate campuses. LSR Realty is an authorised channel partner — contact +91 8448660019 for an investment analysis.' } },
+    ],
+  },
+  'whiteland-the-aspen': {
+    '@context': 'https://schema.org',
+    '@type': 'FAQPage',
+    mainEntity: [
+      { '@type': 'Question', name: 'What is Whiteland The Aspen in Gurgaon?', acceptedAnswer: { '@type': 'Answer', text: 'Whiteland The Aspen is a luxury residential project by Whiteland Corporation in Sector 76, Golf Course Extension Road, Gurugram. It offers 3 and 4 BHK residences of 2,937 to 4,054 sqft with a large clubhouse, landscaped greens, and strong connectivity to Golf Course Road and NH 48. RERA: GGM/663/395/2023/07. LSR Realty is an authorised channel partner. Contact +91 8448660019.' } },
+      { '@type': 'Question', name: 'What is the price of Whiteland The Aspen Sector 76 Gurgaon?', acceptedAnswer: { '@type': 'Answer', text: 'Whiteland The Aspen in Sector 76, Golf Course Extension Road is priced at approximately ₹14,800 per sqft. A 3 BHK of 2,937 sqft starts at approximately ₹4.25 crore and a 4 BHK of 4,054 sqft starts at approximately ₹6 crore. Contact LSR Realty at +91 8448660019 for the current cost sheet and payment plan.' } },
+      { '@type': 'Question', name: 'What is the possession date of Whiteland The Aspen Gurgaon?', acceptedAnswer: { '@type': 'Answer', text: 'Whiteland The Aspen in Sector 76, Golf Course Extension Road has a RERA possession date of November 2030. The project is under construction. RERA registration: GGM/663/395/2023/07. Contact LSR Realty at +91 8448660019 for current construction status.' } },
+      { '@type': 'Question', name: 'Is Whiteland The Aspen Sector 76 a good investment in Gurgaon?', acceptedAnswer: { '@type': 'Answer', text: 'Whiteland The Aspen in Sector 76 is priced at ₹14,800 per sqft in an emerging DLF township belt alongside DLF Privana South (Sector 76–77), offering strong appreciation potential. Sector 76\'s position between Golf Course Extension Road and NH 48 gives dual-corridor connectivity. Contact LSR Realty at +91 8448660019 for a full investment analysis.' } },
     ],
   },
 };
