@@ -178,7 +178,7 @@ const staticRoutes = [
     route: '/about',
     title: 'About LSR Realty | Real Estate Broker & Consultant Gurgaon | HNI & NRI Advisory',
     description: 'LSR Realty is Gurgaon\'s trusted real estate broker, consultant and authorised channel partner — the investment advisory arm of LSR Group. Institutional-grade, research-backed advisory for HNI, UHNI and NRI investors.',
-    keywords: 'LSR Realty, LSR, LSR Reality, LSR Broker, LSR Agent, LSR Real Estate, LSR Company, LSR Real Estate Gurgaon, LSR Realty Gurgaon, about LSR Realty, LSR Group real estate, real estate broker Gurgaon, real estate consultant Gurgaon, property dealer Gurgaon, real estate agent Gurgaon, channel partner Gurgaon, what is channel partner real estate, RERA registered channel partner Gurgaon, HARERA registered channel partner Gurgaon, HARERA registered real estate agent Gurgaon, real estate company Gurgaon, best real estate broker Gurgaon, top real estate company Gurgaon 2026, institutional real estate advisory Gurgaon, HNI NRI real estate advisory Gurgaon, flat for sale Gurgaon, property in Gurgaon, real estate investment advisory India, property advisory services Gurgaon, real estate broker near me Gurgaon, broker near me Gurugram, real estate agent near me Gurgaon, real estate consultant near me Gurugram, Delhi NCR real estate broker, real estate advisory Delhi NCR, NCR property consultant, Noida real estate broker, property investment Delhi NCR',
+    keywords: 'LSR Realty, LSR, LSR Reality, LSR Broker, LSR Agent, LSR Real Estate, LSR Company, LSR Real Estate Gurgaon, LSR Realty Gurgaon, about LSR Realty, LSR Group real estate, real estate broker Gurgaon, real estate consultant Gurgaon, property dealer Gurgaon, real estate agent Gurgaon, channel partner Gurgaon, what is channel partner real estate, RERA registered channel partner Gurgaon, HARERA registered channel partner Gurgaon, HARERA registered real estate agent Gurgaon, LSR Realty HARERA registration, RC HARERA GGM 3740 3335 2025 617, real estate company Gurgaon, best real estate broker Gurgaon, top real estate company Gurgaon 2026, institutional real estate advisory Gurgaon, HNI NRI real estate advisory Gurgaon, flat for sale Gurgaon, property in Gurgaon, real estate investment advisory India, property advisory services Gurgaon, real estate broker near me Gurgaon, broker near me Gurugram, real estate agent near me Gurgaon, real estate consultant near me Gurugram, Delhi NCR real estate broker, real estate advisory Delhi NCR, NCR property consultant, Noida real estate broker, property investment Delhi NCR',
     breadcrumbs: [HOME, { name: 'About LSR Realty', url: `${SITE_URL}/about` }],
     structuredData: [{
       '@context': 'https://schema.org',
@@ -755,6 +755,7 @@ const staticRoutes = [
         '@id': `${SITE_URL}/#local-business`,
         name: 'LSR Realty',
         alternateName: ['LSR', 'LSR Realty Gurgaon', 'LSR Realty Advisory', 'LSR Group Real Estate'],
+        description: 'Authorised real estate channel partner and broker in Gurugram. HARERA agent registration: RC/HARERA/GGM/3740/3335/2025/617.',
         telephone: '+918448660019',
         email: 'marketing@lsrrealty.com',
         url: SITE_URL,
