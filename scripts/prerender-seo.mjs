@@ -176,8 +176,8 @@ const servicesSchema = {
 const staticRoutes = [
   {
     route: '/about',
-    title: 'About LSR Realty | Real Estate Broker & Consultant Gurgaon | HNI & NRI Advisory',
-    description: 'LSR Realty is Gurgaon\'s trusted real estate broker, consultant and authorised channel partner — the investment advisory arm of LSR Group. Institutional-grade, research-backed advisory for HNI, UHNI and NRI investors.',
+    title: 'About LSR Realty | Real Estate Broker Delhi NCR & Gurgaon | HNI & NRI Advisory',
+    description: 'LSR Realty is Delhi NCR\'s trusted real estate broker, consultant and authorised channel partner based in Gurgaon — the investment advisory arm of LSR Group. Institutional-grade advisory for HNI, UHNI and NRI investors.',
     keywords: 'LSR Realty, LSR, LSR Reality, LSR Broker, LSR Agent, LSR Real Estate, LSR Company, LSR Real Estate Gurgaon, LSR Realty Gurgaon, about LSR Realty, LSR Group real estate, real estate broker Gurgaon, real estate consultant Gurgaon, property dealer Gurgaon, real estate agent Gurgaon, channel partner Gurgaon, what is channel partner real estate, RERA registered channel partner Gurgaon, HARERA registered channel partner Gurgaon, HARERA registered real estate agent Gurgaon, LSR Realty HARERA registration, RC HARERA GGM 3740 3335 2025 617, real estate company Gurgaon, best real estate broker Gurgaon, top real estate company Gurgaon 2026, institutional real estate advisory Gurgaon, HNI NRI real estate advisory Gurgaon, flat for sale Gurgaon, property in Gurgaon, real estate investment advisory India, property advisory services Gurgaon, real estate broker near me Gurgaon, broker near me Gurugram, real estate agent near me Gurgaon, real estate consultant near me Gurugram, Delhi NCR real estate broker, real estate advisory Delhi NCR, NCR property consultant, Noida real estate broker, property investment Delhi NCR, best real estate broker Delhi NCR, top real estate consultant Delhi NCR, luxury property consultant Delhi NCR, HNI real estate advisory Delhi NCR, real estate advisor India, luxury real estate Delhi NCR, real estate investment Delhi NCR 2026, property investment Delhi NCR 2026, real estate agent Delhi NCR, top real estate company Delhi NCR 2026, NRI real estate agent Delhi NCR, NRI property consultant India, UHNI real estate advisory NCR, real estate portfolio advisory India, institutional real estate India',
     breadcrumbs: [HOME, { name: 'About LSR Realty', url: `${SITE_URL}/about` }],
     structuredData: [{
@@ -225,7 +225,7 @@ const staticRoutes = [
     route: '/blog',
     title: 'Gurgaon Real Estate Blog | Market Intelligence | LSR Realty',
     description: 'Expert insights on Gurgaon real estate investment, market trends, location guides and NRI advisory from LSR Realty.',
-    keywords: 'Gurgaon real estate blog, Gurugram property market insights, Gurgaon investment guide, real estate news Gurgaon, property prices Gurgaon 2026, flat for sale Gurgaon 2026, apartment rates Gurgaon, best areas to buy property Gurgaon, property investment tips Gurgaon, real estate market Gurgaon, property price per sqft Gurgaon 2026, Gurgaon property market 2026, Golf Course Extension Road investment, Dwarka Expressway property 2026, best sector to invest Gurgaon, property appreciation Gurgaon, NRI property guide India, luxury real estate trends Gurgaon, RERA Haryana news, real estate capital gains Gurgaon, resale property Gurgaon, under construction property Gurgaon, channel partner meaning real estate, home loan Gurgaon guide, stamp duty Gurgaon 2026, circle rate Gurgaon 2026, GST property purchase India, OC occupancy certificate property, carpet area built-up area difference, buy vs rent Gurgaon, capital gains tax property India, LTCG property 2026, Grade A office Gurgaon guide, rental yield property Gurgaon, vastu flat Gurgaon, property registration process Haryana, builder buyer agreement India',
+    keywords: 'Gurgaon real estate blog, Gurugram property market insights, Gurgaon investment guide, real estate news Gurgaon, property prices Gurgaon 2026, flat for sale Gurgaon 2026, apartment rates Gurgaon, best areas to buy property Gurgaon, property investment tips Gurgaon, real estate market Gurgaon, property price per sqft Gurgaon 2026, Gurgaon property market 2026, Golf Course Extension Road investment, Dwarka Expressway property 2026, best sector to invest Gurgaon, property appreciation Gurgaon, NRI property guide India, luxury real estate trends Gurgaon, RERA Haryana news, real estate capital gains Gurgaon, resale property Gurgaon, under construction property Gurgaon, channel partner meaning real estate, home loan Gurgaon guide, stamp duty Gurgaon 2026, circle rate Gurgaon 2026, GST property purchase India, OC occupancy certificate property, carpet area built-up area difference, buy vs rent Gurgaon, capital gains tax property India, LTCG property 2026, Grade A office Gurgaon guide, rental yield property Gurgaon, vastu flat Gurgaon, property registration process Haryana, builder buyer agreement India, Delhi NCR real estate blog, real estate investment Delhi NCR, NRI property investment Delhi NCR, luxury property Delhi NCR, property market Delhi NCR 2026',
     breadcrumbs: [HOME, { name: 'Real Estate Blog', url: `${SITE_URL}/blog` }],
     structuredData: [{
       '@context': 'https://schema.org',
@@ -235,7 +235,7 @@ const staticRoutes = [
       url: `${SITE_URL}/blog`,
       publisher: { '@type': 'Organization', name: 'LSR Realty', url: SITE_URL, logo: { '@type': 'ImageObject', url: `${SITE_URL}/images/Logo2.png` } },
       inLanguage: 'en-IN',
-      about: [{ '@type': 'City', name: 'Gurugram' }, { '@type': 'City', name: 'Gurgaon' }],
+      about: [{ '@type': 'City', name: 'Gurugram' }, { '@type': 'City', name: 'Gurgaon' }, { '@type': 'City', name: 'Delhi' }, { '@type': 'City', name: 'Noida' }, { '@type': 'AdministrativeArea', name: 'Delhi NCR' }],
       dateModified: '2026-12-03',
       hasPart: BLOG_POSTS.filter(p => p.published).map(p => ({
         '@type': 'BlogPosting',
@@ -2831,13 +2831,13 @@ const BLOG_TITLE_OVERRIDES = {
 // Per-blog keyword sets — specific long-tail keywords per post rather than generic cross-post keywords
 const BLOG_KEYWORDS = {
   'golf-course-extension-road-vs-golf-course-road-gurgaon':
-    'Golf Course Extension Road, GCER Gurgaon, Golf Course Road Gurgaon, Golf Course Extension Road property rates, Golf Course Extension Road price per sqft 2026, GCER vs GCR Gurgaon, property rates GCER 2026, best area invest Gurgaon 2026, DLF Arbour Sector 63, DLF Privana Gurgaon, Hines Elevate Vista Sector 63A, new launch GCER 2026, ultra luxury projects GCER 2026, luxury apartments Golf Course Extension Road, Gurgaon luxury residential 2026, Gurgaon real estate investment, LSR Realty',
+    'Golf Course Extension Road, GCER Gurgaon, Golf Course Road Gurgaon, Golf Course Extension Road property rates, Golf Course Extension Road price per sqft 2026, GCER vs GCR Gurgaon, property rates GCER 2026, best area invest Gurgaon 2026, DLF Arbour Sector 63, DLF Privana Gurgaon, Hines Elevate Vista Sector 63A, new launch GCER 2026, ultra luxury projects GCER 2026, luxury apartments Golf Course Extension Road, Gurgaon luxury residential 2026, Gurgaon real estate investment, luxury property Delhi NCR, best area invest Delhi NCR 2026, real estate broker Delhi NCR, LSR Realty',
   'gurgaon-manesar-master-plan-2031-explained':
-    'Gurgaon Manesar Master Plan 2031, Gurgaon Master Plan 2031 explained, DTCP Haryana master plan, Gurgaon land use zones, Gurugram development plan 2031, Gurgaon property zones, Gurgaon master plan 2031 vs 2041, Gurgaon real estate, property investment Gurugram, LSR Realty',
+    'Gurgaon Manesar Master Plan 2031, Gurgaon Master Plan 2031 explained, DTCP Haryana master plan, Gurgaon land use zones, Gurugram development plan 2031, Gurgaon property zones, Gurgaon master plan 2031 vs 2041, Gurgaon real estate, property investment Gurugram, real estate investment Delhi NCR, Delhi NCR master plan, property consultant Delhi NCR, LSR Realty',
   'nri-real-estate-buying-guide-gurgaon':
-    'NRI property investment India, NRI buying property Gurgaon, FEMA NRI real estate, NRE NRO account property investment, NRI real estate Gurugram, NRI home loan India, RERA NRI buyer, Power of Attorney NRI India, NRI property tax India, repatriation NRI property sale, NRI buying guide Gurugram 2026, LSR Realty',
+    'NRI property investment India, NRI buying property Gurgaon, FEMA NRI real estate, NRE NRO account property investment, NRI real estate Gurugram, NRI home loan India, RERA NRI buyer, Power of Attorney NRI India, NRI property tax India, repatriation NRI property sale, NRI buying guide Gurugram 2026, NRI property investment Delhi NCR, NRI real estate advisor Delhi NCR, NRI property consultant India, NRI buying property Delhi, LSR Realty',
   'dlf-arbour-vs-dlf-privana-gurgaon':
-    'DLF Arbour vs DLF Privana South, DLF Arbour Sector 63 resale price, DLF Arbour resale price 2026, DLF Arbour price per sqft 2026, DLF Arbour 4 BHK price 2026, DLF Arbour 12 crore, DLF Arbour 10 crore, DLF Privana South price 2026, DLF Privana South 4 BHK price, DLF Arbour investment, DLF Privana Gurgaon, DLF Arbour vs Privana which is better Gurgaon, GCER luxury apartments, Golf Course Extension Road property, DLF resale Gurgaon, luxury 4 BHK Gurgaon, Gurgaon HNI property investment, LSR Realty',
+    'DLF Arbour vs DLF Privana South, DLF Arbour Sector 63 resale price, DLF Arbour resale price 2026, DLF Arbour price per sqft 2026, DLF Arbour 4 BHK price 2026, DLF Arbour 12 crore, DLF Arbour 10 crore, DLF Privana South price 2026, DLF Privana South 4 BHK price, DLF Arbour investment, DLF Privana Gurgaon, DLF Arbour vs Privana which is better Gurgaon, GCER luxury apartments, Golf Course Extension Road property, DLF resale Gurgaon, luxury 4 BHK Gurgaon, Gurgaon HNI property investment, luxury property Delhi NCR, HNI real estate Delhi NCR, DLF projects Delhi NCR, LSR Realty',
 };
 
 // Per-blog significantLink — cross-links between posts signal topical authority clusters to Google
@@ -2904,7 +2904,7 @@ for (const post of publishedPosts) {
       url: `${SITE_URL}/about`,
       sameAs: ['https://www.linkedin.com/company/lsr-realty/', 'https://www.instagram.com/lsrrealty/'],
       logo: { '@type': 'ImageObject', url: `${SITE_URL}/images/Logo2.png` },
-      knowsAbout: ['real estate investment Gurgaon', 'office leasing Gurgaon', 'NRI property investment India', 'luxury residential advisory Gurgaon', 'commercial real estate Gurgaon'],
+      knowsAbout: ['real estate investment Gurgaon', 'office leasing Gurgaon', 'NRI property investment India', 'luxury residential advisory Gurgaon', 'commercial real estate Gurgaon', 'real estate investment Delhi NCR', 'luxury property Delhi NCR', 'HNI real estate advisory Delhi NCR'],
     },
     publisher: {
       '@type': 'Organization',
@@ -2921,7 +2921,7 @@ for (const post of publishedPosts) {
     wordCount: wordCount || undefined,
     keywords: BLOG_KEYWORDS[post.id] || `${post.category}, Gurgaon real estate, Gurugram property investment, LSR Realty`,
     isPartOf: { '@type': 'Blog', '@id': `${SITE_URL}/blog`, name: 'LSR Realty — Gurgaon Real Estate Blog', url: `${SITE_URL}/blog` },
-    audience: { '@type': 'Audience', audienceType: 'Real estate investors, HNI, NRI, property buyers in Gurgaon' },
+    audience: { '@type': 'Audience', audienceType: 'Real estate investors, HNI, NRI, property buyers in Gurgaon and Delhi NCR' },
     speakable: {
       '@type': 'SpeakableSpecification',
       cssSelector: ['h1', 'h2', '.article-lead', '[data-speakable]'],
