@@ -208,6 +208,16 @@ const staticRoutes = [
           name: 'Does LSR Realty charge an upfront fee for real estate advisory?',
           acceptedAnswer: { '@type': 'Answer', text: 'For property transactions (purchase, leasing, investment in developer projects), LSR Realty\'s fee is a developer or landlord-paid brokerage — investors and tenants pay no upfront fee. For standalone advisory mandates such as portfolio reviews, NRI investment planning, or independent due diligence, fees are structured separately and agreed before engagement. Contact marketing@lsrrealty.com or call +91 8448660019 to discuss your requirements.' },
         },
+        {
+          '@type': 'Question',
+          name: 'Does LSR Realty serve investors from Delhi and across Delhi NCR?',
+          acceptedAnswer: { '@type': 'Answer', text: 'Yes. While LSR Realty\'s base is Gurgaon (Golf Course Extension Road, Sector 58), the firm advises HNI, UHNI and NRI investors from across Delhi NCR — including South Delhi, Delhi, Noida, Greater Noida, and Faridabad — on luxury real estate investment, office leasing, and portfolio strategy in Gurgaon. Many Delhi-based clients invest in Golf Course Extension Road and Golf Course Road properties through LSR Realty. Virtual and remote advisory is fully available. Contact +91 8448660019 or marketing@lsrrealty.com.' },
+        },
+        {
+          '@type': 'Question',
+          name: 'What is LSR Realty\'s HARERA registration number?',
+          acceptedAnswer: { '@type': 'Answer', text: 'LSR Realty\'s HARERA (Haryana Real Estate Regulatory Authority) agent registration number is RC/HARERA/GGM/3740/3335/2025/617. This confirms LSR Realty is a registered real estate agent under the RERA framework in Haryana (Gurugram). You can verify this registration on the HRERA portal at harerait.org.in.' },
+        },
       ],
     }],
   },
@@ -771,6 +781,37 @@ const staticRoutes = [
         skills: 'Sales, Client Coordination, Lead Management, Site Visits',
         industry: 'Real Estate',
         applicationContact: { '@type': 'ContactPoint', email: 'marketing@lsrrealty.com', contactType: 'Hiring' },
+      },
+      {
+        '@context': 'https://schema.org',
+        '@type': 'FAQPage',
+        mainEntity: [
+          {
+            '@type': 'Question',
+            name: 'What jobs are available at LSR Realty Gurgaon?',
+            acceptedAnswer: { '@type': 'Answer', text: 'LSR Realty has three open roles as of December 2026: (1) Leasing Manager — Commercial & Retail Real Estate (full-time, 5–8 years experience, ₹6–12 LPA); (2) Sales Telecaller Intern — Real Estate (internship, freshers welcome); (3) Sales Runner — Real Estate (full-time, client coordination and site visits). All roles are based at 911, Magnum Global Park, Sector 58, Gurugram. Apply at marketing@lsrrealty.com or saboori@lsrrealty.com for the Leasing Manager role.' },
+          },
+          {
+            '@type': 'Question',
+            name: 'How do I apply for a job at LSR Realty?',
+            acceptedAnswer: { '@type': 'Answer', text: 'To apply for a position at LSR Realty, email your CV to marketing@lsrrealty.com (for Sales and Operations roles) or saboori@lsrrealty.com (for the Leasing Manager role). Mention the role you are applying for in the subject line. LSR Realty is based at 911, Magnum Global Park, Sector 58, Golf Course Extension Road, Gurugram, Haryana 122098.' },
+          },
+          {
+            '@type': 'Question',
+            name: 'Does LSR Realty hire freshers for real estate jobs in Gurgaon?',
+            acceptedAnswer: { '@type': 'Answer', text: 'Yes. LSR Realty\'s Sales Telecaller Intern role is open to freshers with strong communication skills. The role involves lead generation, scheduling site visits, and supporting the residential sales team. For experienced professionals, the Leasing Manager role requires 5–8 years in commercial and retail leasing, and the Sales Runner role is open to candidates with 1–3 years of sales or client coordination experience.' },
+          },
+          {
+            '@type': 'Question',
+            name: 'What is the salary for real estate jobs at LSR Realty Gurgaon?',
+            acceptedAnswer: { '@type': 'Answer', text: 'For the Leasing Manager role, LSR Realty offers a salary in the range of ₹6–12 LPA (₹6,00,000–₹12,00,000 per year), commensurate with experience, plus performance incentives. Compensation for the Sales Runner and Sales Telecaller Intern roles is discussed at the interview stage. Email marketing@lsrrealty.com for more information.' },
+          },
+          {
+            '@type': 'Question',
+            name: 'What does LSR Realty look for in a leasing manager?',
+            acceptedAnswer: { '@type': 'Answer', text: 'LSR Realty looks for a Leasing Manager with 5–8 years of experience in commercial and retail leasing in Gurgaon, a strong developer and corporate network, proven track record in office and retail deal closures, and familiarity with Grade A office buildings across Golf Course Road, GCER, Cyber City and Udyog Vihar. Skills in lease negotiations, deal structuring, and tenant representation are essential.' },
+          },
+        ],
       },
     ],
   },
@@ -2235,7 +2276,7 @@ const SECTOR_MAP_FAQS = {
       {
         '@type': 'Question',
         name: 'Is the Gurgaon Master Plan 2031 or 2041 in force?',
-        acceptedAnswer: { '@type': 'Answer', text: 'As of October 2026, the Gurgaon Manesar Master Plan 2031 is the operative legal document for all land use, RERA registrations and development approvals in Gurugram. The Gurgaon Master Plan 2041 is being prepared by GMDA (Gurugram Metropolitan Development Authority) but has not yet been formally notified. Until it is notified, the 2031 plan governs all property transactions.' },
+        acceptedAnswer: { '@type': 'Answer', text: 'As of December 2026, the Gurgaon Manesar Master Plan 2031 is the operative legal document for all land use, RERA registrations and development approvals in Gurugram. The Gurgaon Master Plan 2041 is being prepared by GMDA (Gurugram Metropolitan Development Authority) but has not yet been formally notified. Until it is notified, the 2031 plan governs all property transactions. Track the 2041 plan status at lsrrealty.com/gurgaon-master-plan-2041.' },
       },
       {
         '@type': 'Question',
@@ -2835,8 +2876,8 @@ const BLOG_SIGNIFICANT_LINKS = {
 // touching constants.tsx (which would affect frontend rendering).
 const BLOG_DATE_MODIFIED = {
   'golf-course-extension-road-vs-golf-course-road-gurgaon': '2026-12-03',
-  'gurgaon-manesar-master-plan-2031-explained': '2026-11-30',
-  'nri-real-estate-buying-guide-gurgaon': '2026-11-30',
+  'gurgaon-manesar-master-plan-2031-explained': '2026-12-03',
+  'nri-real-estate-buying-guide-gurgaon': '2026-12-03',
   'dlf-arbour-vs-dlf-privana-gurgaon': '2026-12-03',
 };
 
