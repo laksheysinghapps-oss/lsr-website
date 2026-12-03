@@ -2850,6 +2850,29 @@ const totalRoutes = staticRoutes.length + PROJECTS.length + SECTOR_MAPS.length +
 console.log(`✓ Prerendered ${totalRoutes} routes: BreadcrumbList, RealEstateListing, Article, ItemList, Blog, Map, WebPage, JobPosting, FAQPage, CollectionPage schemas.`);
 console.log(`✓ Image sitemap: ${imageEntries.length} images across ${imageEntries.length} pages.`);
 
+// ── Inject NEARBY_PROJECT_KEYWORDS into standalone landing page dist copies ───
+// These pages live in public/projects/<id>/index.html and are not processed by
+// the main PROJECTS render loop, so cross-pollination keywords are added here.
+const ALL_STANDALONE_IDS = [
+  'max-estate-59', 'elevate-vista',
+  'dlf-the-dahlias', 'm3m-mansion', 'sobha-altus', 'tarc-ishva', 'whiteland-the-aspen',
+];
+let standaloneInjected = 0;
+for (const id of ALL_STANDALONE_IDS) {
+  const extraKeywords = NEARBY_PROJECT_KEYWORDS[id];
+  if (!extraKeywords?.length) continue;
+  const standaloneHtml = path.join(distDir, 'projects', id, 'index.html');
+  if (!fs.existsSync(standaloneHtml)) continue;
+  let html = fs.readFileSync(standaloneHtml, 'utf8');
+  html = html.replace(
+    /(<meta name="keywords" content=")(.*?)(")/,
+    (_, open, existing, close) => `${open}${existing}, ${extraKeywords.join(', ')}${close}`
+  );
+  fs.writeFileSync(standaloneHtml, html, 'utf8');
+  standaloneInjected++;
+}
+if (standaloneInjected) console.log(`✓ Injected cross-pollination keywords into ${standaloneInjected} standalone landing pages.`);
+
 // ── IndexNow: notify Bing, Yandex & Seznam instantly of all updated URLs ──────
 // Key file must be live at https://lsrrealty.com/d3a4b5c6e7f8a9b0c1d2e3f4a5b6c7d8.txt
 const INDEXNOW_KEY = 'd3a4b5c6e7f8a9b0c1d2e3f4a5b6c7d8';
