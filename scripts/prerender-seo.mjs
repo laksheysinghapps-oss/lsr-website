@@ -2885,20 +2885,34 @@ const ALL_STANDALONE_IDS = [
   'dlf-the-dahlias', 'm3m-mansion', 'sobha-altus', 'tarc-ishva', 'whiteland-the-aspen',
 ];
 let standaloneInjected = 0;
+let standaloneFaqInjected = 0;
 for (const id of ALL_STANDALONE_IDS) {
-  const extraKeywords = NEARBY_PROJECT_KEYWORDS[id];
-  if (!extraKeywords?.length) continue;
   const standaloneHtml = path.join(distDir, 'projects', id, 'index.html');
   if (!fs.existsSync(standaloneHtml)) continue;
   let html = fs.readFileSync(standaloneHtml, 'utf8');
-  html = html.replace(
-    /(<meta name="keywords" content=")(.*?)(")/,
-    (_, open, existing, close) => `${open}${existing}, ${extraKeywords.join(', ')}${close}`
-  );
+
+  // Inject cross-pollination keywords
+  const extraKeywords = NEARBY_PROJECT_KEYWORDS[id];
+  if (extraKeywords?.length) {
+    html = html.replace(
+      /(<meta name="keywords" content=")(.*?)(")/,
+      (_, open, existing, close) => `${open}${existing}, ${extraKeywords.join(', ')}${close}`
+    );
+    standaloneInjected++;
+  }
+
+  // Inject FAQPage schema if not already present and schema is defined
+  const faqSchema = PROJECT_FAQ_SCHEMAS[id];
+  if (faqSchema && !html.includes('"FAQPage"')) {
+    const schemaTag = `<script type="application/ld+json">\n${JSON.stringify(faqSchema, null, 2)}\n</script>\n</head>`;
+    html = html.replace('</head>', schemaTag);
+    standaloneFaqInjected++;
+  }
+
   fs.writeFileSync(standaloneHtml, html, 'utf8');
-  standaloneInjected++;
 }
 if (standaloneInjected) console.log(`✓ Injected cross-pollination keywords into ${standaloneInjected} standalone landing pages.`);
+if (standaloneFaqInjected) console.log(`✓ Injected FAQPage schema into ${standaloneFaqInjected} standalone landing pages.`);
 
 // ── IndexNow: notify Bing, Yandex & Seznam instantly of all updated URLs ──────
 // Key file must be live at https://lsrrealty.com/d3a4b5c6e7f8a9b0c1d2e3f4a5b6c7d8.txt
