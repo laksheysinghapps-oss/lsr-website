@@ -2616,7 +2616,7 @@ const BLOG_FAQ_SCHEMAS = {
       {
         '@type': 'Question',
         name: 'What is the current resale price of DLF Arbour in Gurgaon?',
-        acceptedAnswer: { '@type': 'Answer', text: 'DLF The Arbour is currently trading on the resale market at ₹23,500 to ₹24,000 per sqft. A 4 BHK plus staff unit of 3,900 sqft is priced between ₹9.3 crore and ₹9.5 crore. The project is fully sold out from the developer; all purchases are through the resale market.' },
+        acceptedAnswer: { '@type': 'Answer', text: 'DLF The Arbour is currently trading on the resale market at ₹26,750 to ₹31,500 per sqft (December 2026). A 4 BHK plus staff unit of 3,900+ sqft is priced between ₹10.4 crore and ₹12.4 crore depending on floor, tower, and view. The project is fully sold out from the developer; all purchases are through the resale market. Contact LSR Realty at +91 8448660019 for verified resale inventory and current pricing.' },
       },
       {
         '@type': 'Question',
@@ -2662,7 +2662,7 @@ const BLOG_KEYWORDS = {
   'nri-real-estate-buying-guide-gurgaon':
     'NRI property investment India, NRI buying property Gurgaon, FEMA NRI real estate, NRE NRO account property investment, NRI real estate Gurugram, NRI home loan India, RERA NRI buyer, Power of Attorney NRI India, NRI property tax India, repatriation NRI property sale, NRI buying guide Gurugram 2026, LSR Realty',
   'dlf-arbour-vs-dlf-privana-gurgaon':
-    'DLF Arbour vs DLF Privana South, DLF Arbour Sector 63 resale price, DLF Privana South price 2026, DLF Arbour investment, DLF Privana Gurgaon, GCER luxury apartments, Golf Course Extension Road property, DLF resale Gurgaon, luxury 4 BHK Gurgaon, Gurgaon HNI property investment, LSR Realty',
+    'DLF Arbour vs DLF Privana South, DLF Arbour Sector 63 resale price, DLF Arbour resale price 2026, DLF Arbour price per sqft 2026, DLF Arbour 4 BHK price 2026, DLF Arbour 12 crore, DLF Arbour 10 crore, DLF Privana South price 2026, DLF Privana South 4 BHK price, DLF Arbour investment, DLF Privana Gurgaon, DLF Arbour vs Privana which is better Gurgaon, GCER luxury apartments, Golf Course Extension Road property, DLF resale Gurgaon, luxury 4 BHK Gurgaon, Gurgaon HNI property investment, LSR Realty',
 };
 
 // Per-blog significantLink — cross-links between posts signal topical authority clusters to Google
@@ -2701,7 +2701,7 @@ const BLOG_DATE_MODIFIED = {
   'golf-course-extension-road-vs-golf-course-road-gurgaon': '2026-11-30',
   'gurgaon-manesar-master-plan-2031-explained': '2026-11-30',
   'nri-real-estate-buying-guide-gurgaon': '2026-11-30',
-  'dlf-arbour-vs-dlf-privana-gurgaon': '2026-11-30',
+  'dlf-arbour-vs-dlf-privana-gurgaon': '2026-12-03',
 };
 
 for (const post of publishedPosts) {
