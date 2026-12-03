@@ -117,7 +117,7 @@ function renderRoute({ route, title, description, image, keywords, ogType, struc
         xpath: ['/html/head/title', '/html/head/meta[@name="description"]/@content'],
       },
       isPartOf: { '@type': 'WebSite', '@id': `${SITE_URL}/#website` },
-      dateModified: '2026-12-01',
+      dateModified: '2026-12-03',
     });
   }
 
@@ -226,7 +226,7 @@ const staticRoutes = [
       publisher: { '@type': 'Organization', name: 'LSR Realty', url: SITE_URL, logo: { '@type': 'ImageObject', url: `${SITE_URL}/images/Logo2.png` } },
       inLanguage: 'en-IN',
       about: [{ '@type': 'City', name: 'Gurugram' }, { '@type': 'City', name: 'Gurgaon' }],
-      dateModified: '2026-12-01',
+      dateModified: '2026-12-03',
       hasPart: BLOG_POSTS.filter(p => p.published).map(p => ({
         '@type': 'BlogPosting',
         headline: p.title,
@@ -237,7 +237,7 @@ const staticRoutes = [
         author: { '@type': 'Organization', name: 'LSR Realty Advisory Team', url: SITE_URL },
         publisher: { '@type': 'Organization', name: 'LSR Realty', url: SITE_URL },
         keywords: ({
-          'golf-course-extension-road-vs-golf-course-road-gurgaon': 'Golf Course Extension Road, GCER Gurgaon, Golf Course Road Gurgaon, DLF Arbour Sector 63, DLF Privana Gurgaon, Gurgaon real estate investment, GCER vs GCR Gurgaon, property rates GCER 2026',
+          'golf-course-extension-road-vs-golf-course-road-gurgaon': 'Golf Course Extension Road, GCER Gurgaon, Golf Course Road Gurgaon, DLF Arbour Sector 63, DLF Privana Gurgaon, Hines Elevate Vista Sector 63A, Gurgaon real estate investment, GCER vs GCR Gurgaon, property rates GCER 2026, new launch GCER 2026',
           'gurgaon-manesar-master-plan-2031-explained': 'Gurgaon Manesar Master Plan 2031, Gurgaon Master Plan 2031 explained, DTCP Haryana master plan, Gurgaon land use zones, Gurugram development plan 2031, property investment Gurugram',
           'nri-real-estate-buying-guide-gurgaon': 'NRI property investment India, NRI buying property Gurgaon, FEMA NRI real estate, NRE NRO account property investment, NRI home loan India, RERA NRI buyer, NRI buying guide Gurugram 2026',
           'dlf-arbour-vs-dlf-privana-gurgaon': 'DLF Arbour vs DLF Privana South, DLF Arbour Sector 63 resale price, DLF Arbour resale 2026 price per sqft, DLF Privana South price 2026, GCER luxury apartments, Golf Course Extension Road property, luxury 4 BHK Gurgaon',
@@ -616,7 +616,7 @@ const staticRoutes = [
         containedInPlace: { '@type': 'State', name: 'Haryana', containedInPlace: { '@type': 'Country', name: 'India' } },
       },
       publisher: { '@type': 'Organization', name: 'LSR Realty', url: SITE_URL },
-      dateModified: '2026-12-01',
+      dateModified: '2026-12-03',
     }, {
       '@context': 'https://schema.org',
       '@type': 'FAQPage',
@@ -899,7 +899,7 @@ const staticRoutes = [
       speakable: { '@type': 'SpeakableSpecification', xpath: ['/html/head/title', '/html/head/meta[@name="description"]/@content'] },
       description: 'Detailed tracker for the Gurgaon Master Plan 2041 by GMDA (Gurugram Metropolitan Development Authority). Covers status update, population projection of 55 lakh, new sector development, metro corridors and investment implications.',
       url: `${SITE_URL}/gurgaon-master-plan-2041`,
-      dateModified: '2026-12-01',
+      dateModified: '2026-12-03',
       significantLink: [`${SITE_URL}/maps/gurgaon-manesar-master-plan`, `${SITE_URL}/blog/gurgaon-manesar-master-plan-2031-explained`, `${SITE_URL}/contact`],
       publisher: { '@type': 'Organization', name: 'LSR Realty', url: SITE_URL, logo: `${SITE_URL}/images/Logo2.png` },
       author: { '@type': 'Organization', name: 'LSR Realty', url: SITE_URL },
@@ -2518,7 +2518,7 @@ for (const sector of SECTOR_MAPS) {
     publisher: { '@type': 'Organization', name: 'LSR Realty', url: SITE_URL },
     mapType: isMasterPlan ? 'https://schema.org/ZoningMap' : 'https://schema.org/UrbanMap',
     license: 'https://dtcpharyana.gov.in/',
-    dateModified: '2026-12-02',
+    dateModified: '2026-12-03',
     potentialAction: {
       '@type': 'DownloadAction',
       name: isMasterPlan ? 'Download Gurgaon Master Plan 2031 Map' : `Download ${sector.name} Layout Map`,
@@ -2565,12 +2565,12 @@ const BLOG_FAQ_SCHEMAS = {
       {
         '@type': 'Question',
         name: 'What is the price per sqft on Golf Course Extension Road in 2026?',
-        acceptedAnswer: { '@type': 'Answer', text: 'Golf Course Extension Road (GCER, Sectors 58–65) prices in 2026 range from ₹15,000 to ₹25,000 per sqft for luxury residential projects. DLF Arbour is priced at approximately ₹23,500 to ₹24,000 per sqft. DLF Privana South is priced at ₹7.5 Cr and above for 4 BHK. Emaar Serenity and newer Elan projects on GCER range from ₹15,000 to ₹19,000 per sqft. Contact LSR Realty at +91 8448660019 for current project-specific pricing.' },
+        acceptedAnswer: { '@type': 'Answer', text: 'Golf Course Extension Road (GCER, Sectors 58–77) prices in December 2026 range from ₹15,000 to ₹31,500 per sqft for luxury and ultra-luxury residential projects. DLF The Arbour (resale, Sector 63) is priced at ₹26,750 to ₹31,500 per sqft. DLF Privana South (Sector 76–77) starts at ₹7.5 Cr for 4 BHK. Hines Elevate Vista (new launch, Sector 63A, HARERA 69/2026) starts at ₹20,000–22,000 per sqft. Contact LSR Realty at +91 8448660019 for current project-specific pricing.' },
       },
       {
         '@type': 'Question',
         name: 'Which luxury residential projects are available on Golf Course Extension Road, Gurgaon?',
-        acceptedAnswer: { '@type': 'Answer', text: 'Active luxury projects on Golf Course Extension Road (GCER) in 2026 include DLF The Arbour (Sector 63, ultra-luxury 4 BHK, resale only), DLF Privana South (Sector 76–77, luxury 4 BHK), Emaar Serenity (Sector 65, 3 and 4 BHK), Elan Paradise (Sector 50), and AIPL Joy Street (high-street retail). LSR Realty is an authorised advisor for all these projects. Contact +91 8448660019 or marketing@lsrrealty.com.' },
+        acceptedAnswer: { '@type': 'Answer', text: 'Active luxury and ultra-luxury projects on Golf Course Extension Road (GCER) in 2026 include: DLF The Arbour (Sector 63, ultra-luxury 4 BHK, resale ₹12.44 Cr+), DLF Privana South (Sector 76–77, luxury 4 BHK, ₹7.5 Cr+), Hines Elevate Vista (Sector 63A, new launch 3.5 & 4.5 BHK, ₹7.5 Cr+, HARERA 69/2026), Max Estate 59 (Sector 59, ultra-luxury 4 BHK & penthouses), TARC Ishva (Sector 63A, ultra-luxury 4 BHK), and Whiteland The Aspen (Sector 76, luxury 3 & 4 BHK). LSR Realty is an authorised advisor for all these projects. Contact +91 8448660019 or marketing@lsrrealty.com.' },
       },
     ],
   },
@@ -2683,7 +2683,7 @@ const BLOG_TITLE_OVERRIDES = {
 // Per-blog keyword sets — specific long-tail keywords per post rather than generic cross-post keywords
 const BLOG_KEYWORDS = {
   'golf-course-extension-road-vs-golf-course-road-gurgaon':
-    'Golf Course Extension Road, GCER Gurgaon, Golf Course Road Gurgaon, Golf Course Extension Road property rates, DLF Arbour Sector 63, DLF Privana Gurgaon, Gurgaon luxury residential 2026, Gurgaon real estate investment, GCER vs GCR Gurgaon, property rates GCER 2026, LSR Realty',
+    'Golf Course Extension Road, GCER Gurgaon, Golf Course Road Gurgaon, Golf Course Extension Road property rates, Golf Course Extension Road price per sqft 2026, GCER vs GCR Gurgaon, property rates GCER 2026, best area invest Gurgaon 2026, DLF Arbour Sector 63, DLF Privana Gurgaon, Hines Elevate Vista Sector 63A, new launch GCER 2026, ultra luxury projects GCER 2026, luxury apartments Golf Course Extension Road, Gurgaon luxury residential 2026, Gurgaon real estate investment, LSR Realty',
   'gurgaon-manesar-master-plan-2031-explained':
     'Gurgaon Manesar Master Plan 2031, Gurgaon Master Plan 2031 explained, DTCP Haryana master plan, Gurgaon land use zones, Gurugram development plan 2031, Gurgaon property zones, Gurgaon master plan 2031 vs 2041, Gurgaon real estate, property investment Gurugram, LSR Realty',
   'nri-real-estate-buying-guide-gurgaon':
@@ -2696,6 +2696,8 @@ const BLOG_KEYWORDS = {
 const BLOG_SIGNIFICANT_LINKS = {
   'golf-course-extension-road-vs-golf-course-road-gurgaon': [
     `${SITE_URL}/blog/gurgaon-manesar-master-plan-2031-explained`,
+    `${SITE_URL}/blog/dlf-arbour-vs-dlf-privana-gurgaon`,
+    `${SITE_URL}/projects/elevate-vista`,
     `${SITE_URL}/projects`,
     `${SITE_URL}/services`,
     `${SITE_URL}/contact`,
@@ -2725,7 +2727,7 @@ const BLOG_SIGNIFICANT_LINKS = {
 // Explicit dateModified for published posts — signals content freshness to Google without
 // touching constants.tsx (which would affect frontend rendering).
 const BLOG_DATE_MODIFIED = {
-  'golf-course-extension-road-vs-golf-course-road-gurgaon': '2026-11-30',
+  'golf-course-extension-road-vs-golf-course-road-gurgaon': '2026-12-03',
   'gurgaon-manesar-master-plan-2031-explained': '2026-11-30',
   'nri-real-estate-buying-guide-gurgaon': '2026-11-30',
   'dlf-arbour-vs-dlf-privana-gurgaon': '2026-12-03',
