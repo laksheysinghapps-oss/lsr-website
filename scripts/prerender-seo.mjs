@@ -117,7 +117,7 @@ function renderRoute({ route, title, description, image, keywords, ogType, struc
         xpath: ['/html/head/title', '/html/head/meta[@name="description"]/@content'],
       },
       isPartOf: { '@type': 'WebSite', '@id': `${SITE_URL}/#website` },
-      dateModified: '2026-12-03',
+      dateModified: '2026-12-04',
     });
   }
 
@@ -225,7 +225,7 @@ const staticRoutes = [
     route: '/blog',
     title: 'Gurgaon Real Estate Blog | Market Intelligence | LSR Realty',
     description: 'Expert insights on Gurgaon real estate investment, market trends, location guides and NRI advisory from LSR Realty.',
-    keywords: 'Gurgaon real estate blog, Gurugram property market insights, Gurgaon investment guide, real estate news Gurgaon, property prices Gurgaon 2026, flat for sale Gurgaon 2026, apartment rates Gurgaon, best areas to buy property Gurgaon, property investment tips Gurgaon, real estate market Gurgaon, property price per sqft Gurgaon 2026, Gurgaon property market 2026, Golf Course Extension Road investment, Dwarka Expressway property 2026, best sector to invest Gurgaon, property appreciation Gurgaon, NRI property guide India, luxury real estate trends Gurgaon, RERA Haryana news, real estate capital gains Gurgaon, resale property Gurgaon, under construction property Gurgaon, channel partner meaning real estate, home loan Gurgaon guide, stamp duty Gurgaon 2026, circle rate Gurgaon 2026, GST property purchase India, OC occupancy certificate property, carpet area built-up area difference, buy vs rent Gurgaon, capital gains tax property India, LTCG property 2026, Grade A office Gurgaon guide, rental yield property Gurgaon, vastu flat Gurgaon, property registration process Haryana, builder buyer agreement India, Delhi NCR real estate blog, real estate investment Delhi NCR, NRI property investment Delhi NCR, luxury property Delhi NCR, property market Delhi NCR 2026',
+    keywords: 'Gurgaon real estate blog, Gurugram property market insights, Gurgaon investment guide, real estate news Gurgaon, property prices Gurgaon 2026, flat for sale Gurgaon 2026, apartment rates Gurgaon, best areas to buy property Gurgaon, property investment tips Gurgaon, real estate market Gurgaon, property price per sqft Gurgaon 2026, Gurgaon property market 2026, Golf Course Extension Road investment, Dwarka Expressway property 2026, best sector to invest Gurgaon, property appreciation Gurgaon, NRI property guide India, luxury real estate trends Gurgaon, RERA Haryana news, real estate capital gains Gurgaon, resale property Gurgaon, under construction property Gurgaon, channel partner meaning real estate, home loan Gurgaon guide, stamp duty Gurgaon 2026, circle rate Gurgaon 2026, GST property purchase India, OC occupancy certificate property, carpet area built-up area difference, buy vs rent Gurgaon, capital gains tax property India, LTCG property 2026, Grade A office Gurgaon guide, rental yield property Gurgaon, vastu flat Gurgaon, property registration process Haryana, builder buyer agreement India, Delhi NCR real estate blog, real estate investment Delhi NCR, NRI property investment Delhi NCR, luxury property Delhi NCR, property market Delhi NCR 2026, Gurgaon real estate market 2027, property investment Gurgaon 2027, new launch Gurgaon 2027, real estate outlook Gurgaon 2027, Gurgaon vs Noida 2026 investment',
     breadcrumbs: [HOME, { name: 'Real Estate Blog', url: `${SITE_URL}/blog` }],
     structuredData: [{
       '@context': 'https://schema.org',
@@ -236,7 +236,7 @@ const staticRoutes = [
       publisher: { '@type': 'Organization', name: 'LSR Realty', url: SITE_URL, logo: { '@type': 'ImageObject', url: `${SITE_URL}/images/Logo2.png` } },
       inLanguage: 'en-IN',
       about: [{ '@type': 'City', name: 'Gurugram' }, { '@type': 'City', name: 'Gurgaon' }, { '@type': 'City', name: 'Delhi' }, { '@type': 'City', name: 'Noida' }, { '@type': 'AdministrativeArea', name: 'Delhi NCR' }],
-      dateModified: '2026-12-03',
+      dateModified: '2026-12-04',
       hasPart: BLOG_POSTS.filter(p => p.published).map(p => ({
         '@type': 'BlogPosting',
         headline: p.title,
@@ -547,7 +547,7 @@ const staticRoutes = [
     route: '/projects',
     title: 'Luxury Property Investment & Leasing Opportunities Delhi NCR & Gurgaon | LSR Realty',
     description: 'Browse LSR Realty\'s curated portfolio of vetted luxury residential, Grade A office and premium retail opportunities across Delhi NCR and Gurgaon — HNI & NRI investment advisory.',
-    keywords: 'property in Gurgaon, property in Gurugram, flat for sale Gurgaon, apartment for sale Gurgaon, 2 BHK flat Gurgaon, 3 BHK flat Gurgaon, 4 BHK flat Gurgaon, villa for sale Gurgaon, plot for sale Gurgaon, ready to move flats Gurgaon, new launch property Gurgaon, pre-launch property Gurgaon, luxury property Gurgaon, buy flat in Gurgaon, residential property for sale Gurgaon, office space for lease Gurgaon, shop for lease Gurgaon, retail space Gurgaon, commercial property Gurgaon, Gurgaon real estate projects, Gurgaon investment properties, Gurgaon leasing opportunities, residential projects Gurgaon, commercial projects Gurgaon, luxury property Delhi NCR, property investment Delhi NCR 2026, real estate investment Delhi NCR, luxury apartment Delhi NCR, best property investment NCR, luxury residential project NCR, HNI property Delhi NCR, NRI property investment Delhi NCR, property near Delhi luxury, luxury real estate near Delhi, best project near Delhi 2026, DLF property Gurgaon, Elan project Gurgaon, Emaar property Gurgaon, AIPL project Gurgaon, M3M Gurgaon property, M3M Golf Estate Sector 65, M3M Heights Sector 65 Gurgaon, Godrej Properties Gurgaon, Sobha Realty Gurgaon, Signature Global Gurgaon, Signature Global Park Gurgaon, Mahindra Lifespaces Gurgaon, Whiteland Corporation Gurgaon, Smartworld Developers Gurgaon, Smartworld The Edition Gurgaon, Central Park Resorts Gurgaon, BPTP Gurgaon, Krisumi Waterfall Residences Gurgaon, Vatika Group Gurgaon, Raheja Developers Gurgaon, Eldeco Fairway Reserve Gurgaon, 3 BHK ready to move Gurgaon, 4 BHK ready to move Gurgaon, 5 BHK luxury apartment Gurgaon, property with best ROI Gurgaon, best real estate investment Gurgaon, property price appreciation Gurgaon, rental yield property Gurgaon, RERA registered projects Gurgaon, HRERA approved flats Gurgaon, eco-friendly apartments Gurgaon, IGBC certified apartments Gurgaon, smart home Gurgaon, Sector 65 property Gurgaon, Sector 58 property Gurgaon, Sector 82 property Gurgaon, Sector 86 property Gurgaon, Sector 89 property Gurgaon, Sector 102 property Gurgaon, Sector 103 property Gurgaon, Sector 57 property Gurgaon, Sector 43 Gurgaon property, best sector to invest Gurgaon, which sector is best Gurgaon, highest appreciation area Gurgaon, LSR Realty projects, DLF Arbour vs DLF Privana South, DLF Arbour Sector 63 Gurgaon, DLF Privana South Sector 76 Gurgaon, Max Estate 59 Sector 59 Gurgaon, Hines Elevate Vista Sector 63A Gurgaon, Max Estate 59 vs Hines Elevate Vista, Hines Elevate Vista vs DLF Arbour, new launch project GCER 2026, best new launch Gurgaon 2026, under construction luxury apartment Gurgaon, luxury apartment new launch Golf Course Extension Road, resale luxury apartment Gurgaon, ready to move luxury flat Gurgaon, DLF The Dahlias Sector 54, DLF Magnolias Sector 42, DLF new project Gurgaon 2026, Emaar project Gurgaon 2026, Sobha Altus Sector 106 Gurgaon, M3M Mansion Sector 113 Gurgaon, TARC Ishva Sector 63A Gurgaon, Whiteland The Aspen Sector 76, luxury project Golf Course Extension Road vs Dwarka Expressway, GCER vs Dwarka Expressway investment, best residential project Gurgaon under 10 crore, luxury property under 5 crore Gurgaon, ultra luxury property Gurgaon above 10 crore, how to book property in Gurgaon, how to buy flat in Gurgaon, channel partner DLF Gurgaon, authorised DLF channel partner Gurgaon, authorised Emaar channel partner Gurgaon, authorised M3M channel partner Gurgaon, trusted developer Gurgaon 2026, best developer Gurgaon 2026, Sector 63A projects Gurgaon, Sector 59 Gurgaon projects, Sector 76 Gurgaon projects, Sector 77 Gurgaon projects, Sector 106 Gurgaon property, Sector 113 Gurgaon property, luxury project Sector 63 Gurgaon, looking to buy flat in Gurgaon, looking for luxury apartment Gurgaon, want to invest in Gurgaon real estate, Gurgaon property investment 2026, best property investment Gurgaon 2026',
+    keywords: 'property in Gurgaon, property in Gurugram, flat for sale Gurgaon, apartment for sale Gurgaon, 2 BHK flat Gurgaon, 3 BHK flat Gurgaon, 4 BHK flat Gurgaon, villa for sale Gurgaon, plot for sale Gurgaon, ready to move flats Gurgaon, new launch property Gurgaon, pre-launch property Gurgaon, luxury property Gurgaon, buy flat in Gurgaon, residential property for sale Gurgaon, office space for lease Gurgaon, shop for lease Gurgaon, retail space Gurgaon, commercial property Gurgaon, Gurgaon real estate projects, Gurgaon investment properties, Gurgaon leasing opportunities, residential projects Gurgaon, commercial projects Gurgaon, luxury property Delhi NCR, property investment Delhi NCR 2026, real estate investment Delhi NCR, luxury apartment Delhi NCR, best property investment NCR, luxury residential project NCR, HNI property Delhi NCR, NRI property investment Delhi NCR, property near Delhi luxury, luxury real estate near Delhi, best project near Delhi 2026, DLF property Gurgaon, Elan project Gurgaon, Emaar property Gurgaon, AIPL project Gurgaon, M3M Gurgaon property, M3M Golf Estate Sector 65, M3M Heights Sector 65 Gurgaon, Godrej Properties Gurgaon, Sobha Realty Gurgaon, Signature Global Gurgaon, Signature Global Park Gurgaon, Mahindra Lifespaces Gurgaon, Whiteland Corporation Gurgaon, Smartworld Developers Gurgaon, Smartworld The Edition Gurgaon, Central Park Resorts Gurgaon, BPTP Gurgaon, Krisumi Waterfall Residences Gurgaon, Vatika Group Gurgaon, Raheja Developers Gurgaon, Eldeco Fairway Reserve Gurgaon, 3 BHK ready to move Gurgaon, 4 BHK ready to move Gurgaon, 5 BHK luxury apartment Gurgaon, property with best ROI Gurgaon, best real estate investment Gurgaon, property price appreciation Gurgaon, rental yield property Gurgaon, RERA registered projects Gurgaon, HRERA approved flats Gurgaon, eco-friendly apartments Gurgaon, IGBC certified apartments Gurgaon, smart home Gurgaon, Sector 65 property Gurgaon, Sector 58 property Gurgaon, Sector 82 property Gurgaon, Sector 86 property Gurgaon, Sector 89 property Gurgaon, Sector 102 property Gurgaon, Sector 103 property Gurgaon, Sector 57 property Gurgaon, Sector 43 Gurgaon property, best sector to invest Gurgaon, which sector is best Gurgaon, highest appreciation area Gurgaon, LSR Realty projects, DLF Arbour vs DLF Privana South, DLF Arbour Sector 63 Gurgaon, DLF Privana South Sector 76 Gurgaon, Max Estate 59 Sector 59 Gurgaon, Hines Elevate Vista Sector 63A Gurgaon, Max Estate 59 vs Hines Elevate Vista, Hines Elevate Vista vs DLF Arbour, new launch project GCER 2026, best new launch Gurgaon 2026, under construction luxury apartment Gurgaon, luxury apartment new launch Golf Course Extension Road, resale luxury apartment Gurgaon, ready to move luxury flat Gurgaon, DLF The Dahlias Sector 54, DLF Magnolias Sector 42, DLF new project Gurgaon 2026, Emaar project Gurgaon 2026, Sobha Altus Sector 106 Gurgaon, M3M Mansion Sector 113 Gurgaon, TARC Ishva Sector 63A Gurgaon, Whiteland The Aspen Sector 76, luxury project Golf Course Extension Road vs Dwarka Expressway, GCER vs Dwarka Expressway investment, best residential project Gurgaon under 10 crore, luxury property under 5 crore Gurgaon, ultra luxury property Gurgaon above 10 crore, how to book property in Gurgaon, how to buy flat in Gurgaon, channel partner DLF Gurgaon, authorised DLF channel partner Gurgaon, authorised Emaar channel partner Gurgaon, authorised M3M channel partner Gurgaon, trusted developer Gurgaon 2026, best developer Gurgaon 2026, Sector 63A projects Gurgaon, Sector 59 Gurgaon projects, Sector 76 Gurgaon projects, Sector 77 Gurgaon projects, Sector 106 Gurgaon property, Sector 113 Gurgaon property, luxury project Sector 63 Gurgaon, looking to buy flat in Gurgaon, looking for luxury apartment Gurgaon, want to invest in Gurgaon real estate, Gurgaon property investment 2026, best property investment Gurgaon 2026, new launch project Gurgaon 2027, best new launch Gurgaon 2027, property investment Gurgaon 2027, luxury project Gurgaon 2027, Gurgaon real estate 2027 outlook, property prices Gurgaon 2027, Gurgaon vs Noida investment 2026',
     breadcrumbs: [HOME, { name: 'Projects & Listings', url: `${SITE_URL}/projects` }],
     structuredData: [{
       '@context': 'https://schema.org',
@@ -662,7 +662,7 @@ const staticRoutes = [
         containedInPlace: { '@type': 'State', name: 'Haryana', containedInPlace: { '@type': 'Country', name: 'India' } },
       },
       publisher: { '@type': 'Organization', name: 'LSR Realty', url: SITE_URL },
-      dateModified: '2026-12-03',
+      dateModified: '2026-12-04',
     }, {
       '@context': 'https://schema.org',
       '@type': 'FAQPage',
@@ -742,7 +742,7 @@ const staticRoutes = [
         '@type': 'JobPosting',
         title: 'Leasing Manager — Commercial & Retail Real Estate',
         description: 'LSR Realty is looking for an experienced Leasing Manager to drive commercial and retail leasing across office spaces, retail outlets, high streets, malls, and mixed-use developments in Gurgaon.',
-        datePosted: '2026-12-03',
+        datePosted: '2026-12-04',
         validThrough: '2027-03-31',
         employmentType: 'FULL_TIME',
         hiringOrganization: { '@type': 'Organization', name: 'LSR Realty', sameAs: SITE_URL, logo: `${SITE_URL}/images/Logo2.png` },
@@ -759,7 +759,7 @@ const staticRoutes = [
         '@type': 'JobPosting',
         title: 'Sales Telecaller Intern — Real Estate',
         description: 'We are looking for enthusiastic Sales Telecaller Interns to join LSR Realty\'s Real Estate Sales Team in Gurgaon. The role involves lead generation, scheduling site visits, and supporting the sales team.',
-        datePosted: '2026-12-03',
+        datePosted: '2026-12-04',
         validThrough: '2027-03-31',
         employmentType: 'INTERN',
         hiringOrganization: { '@type': 'Organization', name: 'LSR Realty', sameAs: SITE_URL, logo: `${SITE_URL}/images/Logo2.png` },
@@ -773,7 +773,7 @@ const staticRoutes = [
         '@type': 'JobPosting',
         title: 'Sales Runner — Real Estate',
         description: 'We are looking for an energetic Sales Runner to support LSR Realty\'s sales team in Gurgaon by managing site visits, client coordination, lead follow-ups, and on-ground sales activities.',
-        datePosted: '2026-12-03',
+        datePosted: '2026-12-04',
         validThrough: '2027-03-31',
         employmentType: 'FULL_TIME',
         hiringOrganization: { '@type': 'Organization', name: 'LSR Realty', sameAs: SITE_URL, logo: `${SITE_URL}/images/Logo2.png` },
@@ -965,7 +965,7 @@ const staticRoutes = [
   {
     route: '/gurgaon-master-plan-2041',
     title: 'Gurgaon Master Plan 2041: Latest Status, New Sectors, Map & Investment Guide | LSR Realty',
-    description: 'Gurgaon Master Plan 2041 latest update (December 2026): GMDA draft status, new sectors, metro corridors, 55 lakh population projection, and what the 2041 plan means for real estate investment across Gurgaon.',
+    description: 'Gurgaon Master Plan 2041 latest update (December 2026): GMDA draft status, new sectors, metro corridors, 55 lakh population projection, and what the 2041 plan means for real estate investment in Gurgaon in 2027 and beyond.',
     keywords: 'Gurgaon Master Plan 2041, Gurugram Master Plan 2041, Gurgaon Master Plan 2041 latest news, Gurgaon Master Plan 2041 latest news 2026, Gurgaon Master Plan 2041 status, Gurgaon Master Plan 2041 approved, Gurgaon Master Plan 2041 notification, Gurgaon Master Plan 2041 draft, Gurgaon Master Plan 2041 map, Gurgaon Master Plan 2041 PDF, Gurgaon Master Plan 2041 PDF download, Gurgaon Master Plan 2041 free download, GMDA Master Plan 2041, GMDA 2041 plan Gurgaon, Gurgaon 2041 master plan new sectors, Gurugram new sectors 2041, Gurgaon Master Plan 2041 sectors, Gurgaon Master Plan 2041 zones, Gurgaon Master Plan 2041 residential zones, Gurgaon Master Plan 2041 commercial zones, Gurgaon Master Plan 2041 metro corridors, Gurgaon Master Plan 2041 infrastructure, Gurgaon master plan 2041 vs 2031, Gurgaon 2041 investment, Gurgaon Master Plan 2041 property rates, Gurgaon Master Plan 2041 real estate impact, Gurgaon Master Plan 2041 Dwarka Expressway, Gurgaon Master Plan 2041 Manesar, Gurgaon Master Plan 2041 Sohna, Gurgaon Master Plan 2041 New Gurgaon, DTCP Haryana 2041 plan, Gurgaon development plan 2041, Gurugram urban development 2041, Gurgaon master plan 2041 when released, next master plan Gurgaon, Gurgaon master plan after 2031, Delhi NCR master plan 2041, real estate investment Delhi NCR 2041, Delhi NCR property development plan, NCR urban development 2041',
     breadcrumbs: [HOME, { name: 'Gurgaon Master Plan 2041', url: `${SITE_URL}/gurgaon-master-plan-2041` }],
     structuredData: [{
@@ -976,7 +976,7 @@ const staticRoutes = [
       speakable: { '@type': 'SpeakableSpecification', xpath: ['/html/head/title', '/html/head/meta[@name="description"]/@content'] },
       description: 'Comprehensive tracker for the Gurgaon Master Plan 2041 by GMDA (Gurugram Metropolitan Development Authority). Covers December 2026 status update, 55 lakh population projection, new sector development areas, proposed metro corridors, Manesar and Sohna integration, and real estate investment implications across Gurgaon corridors.',
       url: `${SITE_URL}/gurgaon-master-plan-2041`,
-      dateModified: '2026-12-03',
+      dateModified: '2026-12-04',
       significantLink: [
         `${SITE_URL}/maps/gurgaon-manesar-master-plan`,
         `${SITE_URL}/blog/gurgaon-manesar-master-plan-2031-explained`,
@@ -2042,7 +2042,7 @@ for (const project of PROJECTS) {
     description: project.description,
     url: projectUrl,
     image: projectImage,
-    datePosted: '2026-12-03',
+    datePosted: '2026-12-04',
     availableAtOrFrom: {
       '@type': 'Place',
       name: `${project.name}, ${project.location}`,
@@ -2666,7 +2666,7 @@ for (const sector of SECTOR_MAPS) {
     publisher: { '@type': 'Organization', name: 'LSR Realty', url: SITE_URL },
     mapType: isMasterPlan ? 'https://schema.org/ZoningMap' : 'https://schema.org/UrbanMap',
     license: 'https://dtcpharyana.gov.in/',
-    dateModified: '2026-12-03',
+    dateModified: '2026-12-04',
     potentialAction: {
       '@type': 'DownloadAction',
       name: isMasterPlan ? 'Download Gurgaon Master Plan 2031 Map' : `Download ${sector.name} Layout Map`,
@@ -2875,10 +2875,10 @@ const BLOG_SIGNIFICANT_LINKS = {
 // Explicit dateModified for published posts — signals content freshness to Google without
 // touching constants.tsx (which would affect frontend rendering).
 const BLOG_DATE_MODIFIED = {
-  'golf-course-extension-road-vs-golf-course-road-gurgaon': '2026-12-03',
-  'gurgaon-manesar-master-plan-2031-explained': '2026-12-03',
-  'nri-real-estate-buying-guide-gurgaon': '2026-12-03',
-  'dlf-arbour-vs-dlf-privana-gurgaon': '2026-12-03',
+  'golf-course-extension-road-vs-golf-course-road-gurgaon': '2026-12-04',
+  'gurgaon-manesar-master-plan-2031-explained': '2026-12-04',
+  'nri-real-estate-buying-guide-gurgaon': '2026-12-04',
+  'dlf-arbour-vs-dlf-privana-gurgaon': '2026-12-04',
 };
 
 for (const post of publishedPosts) {
