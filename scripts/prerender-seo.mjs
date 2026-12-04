@@ -492,7 +492,7 @@ const staticRoutes = [
         {
           '@type': 'Question',
           name: 'What is the price per sqft for residential property on Golf Course Extension Road in 2026?',
-          acceptedAnswer: { '@type': 'Answer', text: 'Residential property rates on Golf Course Extension Road (GCER) in Gurgaon (2026): New launch projects (Hines Elevate Vista, Max Estate 59): ₹20,000–₹28,000 per sqft; Ready-to-move luxury (DLF Arbour, DLF Privana South): ₹18,000–₹25,000 per sqft; Mid-segment residential (Sectors 70–76, GCER extension): ₹12,000–₹18,000 per sqft. GCER has seen 15–20% appreciation in the last 2 years on the back of limited Grade A supply and strong HNI and NRI demand. Super built-up area prices are quoted; carpet area prices are 30–40% higher. For current floor-wise pricing and payment plans, contact LSR Realty at +91 8448660019.' },
+          acceptedAnswer: { '@type': 'Answer', text: 'Residential property rates on Golf Course Extension Road (GCER) in Gurgaon (2026): New launch projects (Hines Elevate Vista, Max Estate 59): ₹20,000–₹28,000 per sqft; Ready-to-move luxury (DLF Arbour resale ₹26,750–₹31,500/sqft, DLF Privana South): ₹18,000–₹31,500 per sqft; Mid-segment residential (Sectors 70–76, GCER extension): ₹12,000–₹18,000 per sqft. GCER has seen 15–20% appreciation in the last 2 years on the back of limited Grade A supply and strong HNI and NRI demand. Super built-up area prices are quoted; carpet area prices are 30–40% higher. For current floor-wise pricing and payment plans, contact LSR Realty at +91 8448660019.' },
         },
       ],
     }, {
@@ -832,7 +832,7 @@ const staticRoutes = [
         '@id': `${SITE_URL}/#local-business`,
         name: 'LSR Realty',
         alternateName: ['LSR', 'LSR Realty Gurgaon', 'LSR Realty Advisory', 'LSR Group Real Estate'],
-        description: 'Authorised real estate channel partner and broker in Gurugram, serving HNI, UHNI and NRI investors across Delhi NCR. HARERA agent registration: RC/HARERA/GGM/3740/3335/2025/617.',
+        description: 'LSR Realty is Delhi NCR\'s trusted real estate broker and authorised channel partner, based in Gurugram (Sector 58, Golf Course Extension Road). The firm serves HNI, UHNI and NRI investors across all Delhi NCR markets — Gurgaon, Noida, Greater Noida, Faridabad, and Delhi — for luxury residential investment, Grade A office leasing, retail leasing, and portfolio advisory. HARERA registration: RC/HARERA/GGM/3740/3335/2025/617.',
         telephone: '+918448660019',
         email: 'marketing@lsrrealty.com',
         url: SITE_URL,
@@ -2291,7 +2291,7 @@ const SECTOR_MAP_FAQS = {
     mainEntity: [
       { '@type': 'Question', name: 'How do I download the Sector 65 Gurgaon map for free?', acceptedAnswer: { '@type': 'Answer', text: 'The Sector 65 Gurgaon official layout plan is available for free at lsrrealty.com/maps/sector-65. The DTCP Haryana approved map shows plot boundaries, road widths, land use zones, and park areas. No registration required — click the map to view full resolution and save it.' } },
       { '@type': 'Question', name: 'What projects are in Sector 65 Golf Course Extension Road Gurgaon?', acceptedAnswer: { '@type': 'Answer', text: 'Sector 65 on Golf Course Extension Road, Gurgaon is home to several major projects: DLF The Arbour (ultra-luxury 4 BHK, sectors 63-65 cluster), AIPL Joy Central (premium retail mall), Emaar India Business Centre (Grade A office), AIPL Signature (office tower), and Emaar Serenity Hills (luxury residential in adjacent Sector 65/86 zone). The sector is one of the most active on GCER for both residential and commercial real estate.' } },
-      { '@type': 'Question', name: 'What is the property rate in Sector 65 Gurgaon in 2026?', acceptedAnswer: { '@type': 'Answer', text: 'Sector 65, Golf Course Extension Road, Gurgaon property rates in 2026 range from ₹15,000 to ₹25,000 per sqft for luxury residential. DLF The Arbour trades at ₹23,500 to ₹24,000 per sqft on the resale market. Commercial office space in AIPL projects on GCER is priced on request. Contact LSR Realty at +91 8448660019 for current per-sqft pricing and investment analysis.' } },
+      { '@type': 'Question', name: 'What is the property rate in Sector 65 Gurgaon in 2026?', acceptedAnswer: { '@type': 'Answer', text: 'Sector 65, Golf Course Extension Road, Gurgaon property rates in 2026 range from ₹15,000 to ₹31,500 per sqft for luxury residential. DLF The Arbour trades at ₹26,750 to ₹31,500 per sqft on the resale market. Commercial office space in AIPL projects on GCER is priced on request. Contact LSR Realty at +91 8448660019 for current per-sqft pricing and investment analysis.' } },
       { '@type': 'Question', name: 'Is Sector 65 Gurgaon good for property investment?', acceptedAnswer: { '@type': 'Answer', text: 'Sector 65, Golf Course Extension Road is one of Gurgaon\'s top investment corridors. It combines ultra-luxury residential (DLF Arbour), premium commercial (AIPL Joy Central, Emaar IBC), and strong retail activity. Rapid Metro access at Sector 55-56 (approximately 5 km) and proximity to the GCER corporate belt make it a well-rounded long-term investment zone.' } },
     ],
   },
@@ -2708,7 +2708,7 @@ const BLOG_FAQ_SCHEMAS = {
       {
         '@type': 'Question',
         name: 'Is Golf Course Extension Road better than Golf Course Road for property investment?',
-        acceptedAnswer: { '@type': 'Answer', text: 'GCER (Golf Course Extension Road, Sectors 58–65) has outperformed Golf Course Road in price appreciation since 2020. One LSR Realty client property on GCER rose from ₹4.68 Cr in September 2021 to ₹17 Cr in 2026, a gain of 263% in under five years. New supply on GCR is limited while GCER has active development with projects like DLF Privana, DLF Arbour, and Emaar Serenity. Current prices on GCER are ₹15,000 to ₹25,000 per sqft versus ₹18,000 to ₹30,000 per sqft on GCR. GCER is the preferred corridor for capital appreciation; GCR is preferred for established luxury and Grade A commercial.' },
+        acceptedAnswer: { '@type': 'Answer', text: 'GCER (Golf Course Extension Road, Sectors 58–65) has outperformed Golf Course Road in price appreciation since 2020. One LSR Realty client property on GCER rose from ₹4.68 Cr in September 2021 to ₹17 Cr in 2026, a gain of 263% in under five years. New supply on GCR is limited while GCER has active development with projects like DLF Privana, DLF Arbour, and Emaar Serenity. Current prices on GCER are ₹15,000 to ₹31,500 per sqft (DLF Arbour resale reaching ₹31,500/sqft) versus ₹18,000 to ₹30,000 per sqft on GCR. GCER is the preferred corridor for capital appreciation; GCR is preferred for established luxury and Grade A commercial.' },
       },
       {
         '@type': 'Question',
