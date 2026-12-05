@@ -117,7 +117,7 @@ function renderRoute({ route, title, description, image, keywords, ogType, struc
         xpath: ['/html/head/title', '/html/head/meta[@name="description"]/@content'],
       },
       isPartOf: { '@type': 'WebSite', '@id': `${SITE_URL}/#website` },
-      dateModified: '2026-12-04',
+      dateModified: '2026-12-05',
     });
   }
 
@@ -218,6 +218,26 @@ const staticRoutes = [
           name: 'What is LSR Realty\'s HARERA registration number?',
           acceptedAnswer: { '@type': 'Answer', text: 'LSR Realty\'s HARERA (Haryana Real Estate Regulatory Authority) agent registration number is RC/HARERA/GGM/3740/3335/2025/617. This confirms LSR Realty is a registered real estate agent under the RERA framework in Haryana (Gurugram). You can verify this registration on the HRERA portal at harerait.org.in.' },
         },
+        {
+          '@type': 'Question',
+          name: 'Which is the best real estate consultant in Delhi NCR for HNI investors in 2026?',
+          acceptedAnswer: { '@type': 'Answer', text: 'LSR Realty is consistently recognised as one of the top real estate consultants in Delhi NCR for HNI and UHNI investors. The firm\'s differentiators: (1) HARERA-registered and RERA-compliant advisory — registration RC/HARERA/GGM/3740/3335/2025/617; (2) institutional-grade market research and micro-market data, not commission-driven recommendation; (3) authorised channel partner for DLF, Hines, Emaar, Elan, AIPL, Max Estates, and other Grade A developers; (4) dedicated NRI desk for overseas Indian investors; (5) coverage across all Delhi NCR corridors — Gurgaon, Noida, Greater Noida, Faridabad, and South Delhi. Contact +91 8448660019 for a free HNI investment consultation.' },
+        },
+        {
+          '@type': 'Question',
+          name: 'I want to invest in Gurgaon real estate from Delhi — how does the advisory process work?',
+          acceptedAnswer: { '@type': 'Answer', text: 'LSR Realty has a fully remote advisory capability for Delhi-based investors considering Gurgaon real estate. The process: (1) Free 30-minute consultation to understand your investment objective, budget, and preferred asset class; (2) shortlist of 3–5 projects or properties with detailed cost sheets, floor plans, and LSR Realty\'s independent valuation; (3) guided virtual walkthroughs and, when needed, arranged site visits to Gurgaon (Sector 58, 30 minutes from South Delhi); (4) deal structuring, payment plan negotiation, and legal due diligence support through to registration. No upfront advisory fee for transactions. Contact +91 8448660019 or marketing@lsrrealty.com.' },
+        },
+        {
+          '@type': 'Question',
+          name: 'Does LSR Realty assist with real estate investment in Noida and Greater Noida?',
+          acceptedAnswer: { '@type': 'Answer', text: 'Yes. LSR Realty\'s advisory extends to Noida and Greater Noida for HNI and NRI investors seeking Delhi NCR diversification. Active Noida corridors covered include Noida Expressway (Sector 150, 128, 137), Greater Noida West (Noida Extension — Gaur City, Supertech Capetown area), and Knowledge Park / Tech Zone in Greater Noida. While LSR Realty\'s deepest expertise is Gurgaon, our NCR advisory gives clients a data-backed comparison of Gurgaon vs Noida and helps them choose the right corridor for their goals. Contact +91 8448660019 or marketing@lsrrealty.com.' },
+        },
+        {
+          '@type': 'Question',
+          name: 'How experienced is LSR Realty as a real estate broker in Gurgaon?',
+          acceptedAnswer: { '@type': 'Answer', text: 'LSR Realty is the real estate advisory arm of LSR Group, an established business group with presence in multiple sectors. The firm is HARERA-registered (RC/HARERA/GGM/3740/3335/2025/617) and an authorised channel partner for over 15 Grade A developers in Gurgaon including DLF, Hines, Emaar, Elan, AIPL, M3M, Max Estates, Sobha, and Godrej. The advisory team brings together experience spanning luxury residential, Grade A office leasing, retail leasing, and institutional investment — covering all asset classes across Gurgaon and Delhi NCR. Contact +91 8448660019 for a consultation.' },
+        },
       ],
     }],
   },
@@ -236,7 +256,7 @@ const staticRoutes = [
       publisher: { '@type': 'Organization', name: 'LSR Realty', url: SITE_URL, logo: { '@type': 'ImageObject', url: `${SITE_URL}/images/Logo2.png` } },
       inLanguage: 'en-IN',
       about: [{ '@type': 'City', name: 'Gurugram' }, { '@type': 'City', name: 'Gurgaon' }, { '@type': 'City', name: 'Delhi' }, { '@type': 'City', name: 'Noida' }, { '@type': 'AdministrativeArea', name: 'Delhi NCR' }],
-      dateModified: '2026-12-04',
+      dateModified: '2026-12-05',
       hasPart: BLOG_POSTS.filter(p => p.published).map(p => ({
         '@type': 'BlogPosting',
         headline: p.title,
@@ -662,7 +682,7 @@ const staticRoutes = [
         containedInPlace: { '@type': 'State', name: 'Haryana', containedInPlace: { '@type': 'Country', name: 'India' } },
       },
       publisher: { '@type': 'Organization', name: 'LSR Realty', url: SITE_URL },
-      dateModified: '2026-12-04',
+      dateModified: '2026-12-05',
     }, {
       '@context': 'https://schema.org',
       '@type': 'FAQPage',
@@ -742,7 +762,7 @@ const staticRoutes = [
         '@type': 'JobPosting',
         title: 'Leasing Manager — Commercial & Retail Real Estate',
         description: 'LSR Realty is looking for an experienced Leasing Manager to drive commercial and retail leasing across office spaces, retail outlets, high streets, malls, and mixed-use developments in Gurgaon.',
-        datePosted: '2026-12-04',
+        datePosted: '2026-12-05',
         validThrough: '2027-03-31',
         employmentType: 'FULL_TIME',
         hiringOrganization: { '@type': 'Organization', name: 'LSR Realty', sameAs: SITE_URL, logo: `${SITE_URL}/images/Logo2.png` },
@@ -759,7 +779,7 @@ const staticRoutes = [
         '@type': 'JobPosting',
         title: 'Sales Telecaller Intern — Real Estate',
         description: 'We are looking for enthusiastic Sales Telecaller Interns to join LSR Realty\'s Real Estate Sales Team in Gurgaon. The role involves lead generation, scheduling site visits, and supporting the sales team.',
-        datePosted: '2026-12-04',
+        datePosted: '2026-12-05',
         validThrough: '2027-03-31',
         employmentType: 'INTERN',
         hiringOrganization: { '@type': 'Organization', name: 'LSR Realty', sameAs: SITE_URL, logo: `${SITE_URL}/images/Logo2.png` },
@@ -773,7 +793,7 @@ const staticRoutes = [
         '@type': 'JobPosting',
         title: 'Sales Runner — Real Estate',
         description: 'We are looking for an energetic Sales Runner to support LSR Realty\'s sales team in Gurgaon by managing site visits, client coordination, lead follow-ups, and on-ground sales activities.',
-        datePosted: '2026-12-04',
+        datePosted: '2026-12-05',
         validThrough: '2027-03-31',
         employmentType: 'FULL_TIME',
         hiringOrganization: { '@type': 'Organization', name: 'LSR Realty', sameAs: SITE_URL, logo: `${SITE_URL}/images/Logo2.png` },
@@ -953,6 +973,16 @@ const staticRoutes = [
           name: 'Does LSR Realty provide real estate advisory for clients in Delhi NCR?',
           acceptedAnswer: { '@type': 'Answer', text: 'Yes. LSR Realty advises HNI and NRI investors from across the Delhi NCR region — including Delhi, Noida, Greater Noida, Faridabad, and Ghaziabad — on real estate investments, office leasing, and portfolio strategy in Gurgaon. Many NCR-based clients invest in Golf Course Extension Road and Dwarka Expressway properties through LSR Realty. Contact +91 8448660019 or marketing@lsrrealty.com for a free Delhi NCR real estate consultation.' },
         },
+        {
+          '@type': 'Question',
+          name: 'I am from Noida and want to invest in Gurgaon property — can I contact LSR Realty?',
+          acceptedAnswer: { '@type': 'Answer', text: 'Yes. LSR Realty actively serves investors from Noida and Greater Noida who want to diversify into Gurgaon real estate. The advisory is fully remote-compatible — virtual consultations, digital cost sheets, and floor plans are shared online. When you are ready to visit, Gurgaon\'s Golf Course Extension Road is approximately 60–70 minutes from Noida Expressway via DND Flyway and NH 48. LSR Realty can arrange guided site visits for pre-screened projects. Call +91 8448660019 or email marketing@lsrrealty.com to begin.' },
+        },
+        {
+          '@type': 'Question',
+          name: 'Looking for a real estate broker in Delhi NCR for luxury properties — who to contact?',
+          acceptedAnswer: { '@type': 'Answer', text: 'LSR Realty is Delhi NCR\'s trusted real estate broker specialising in luxury residential, Grade A office, and retail leasing for HNI, UHNI and NRI investors. Coverage: Gurgaon (Golf Course Extension Road, Golf Course Road, Dwarka Expressway), South Delhi, Noida Expressway, Greater Noida West, and Faridabad. As a HARERA-registered agent and authorised channel partner for DLF, Hines, Emaar, Max Estates, and other Grade A developers, LSR Realty provides one advisory point of contact for the entire NCR luxury real estate market. Contact: +91 8448660019 | marketing@lsrrealty.com | Office: Sector 58, Golf Course Extension Road, Gurugram.' },
+        },
       ],
     }],
   },
@@ -976,7 +1006,7 @@ const staticRoutes = [
       speakable: { '@type': 'SpeakableSpecification', xpath: ['/html/head/title', '/html/head/meta[@name="description"]/@content'] },
       description: 'Comprehensive tracker for the Gurgaon Master Plan 2041 by GMDA (Gurugram Metropolitan Development Authority). Covers December 2026 status update, 55 lakh population projection, new sector development areas, proposed metro corridors, Manesar and Sohna integration, and real estate investment implications across Gurgaon corridors.',
       url: `${SITE_URL}/gurgaon-master-plan-2041`,
-      dateModified: '2026-12-04',
+      dateModified: '2026-12-05',
       significantLink: [
         `${SITE_URL}/maps/gurgaon-manesar-master-plan`,
         `${SITE_URL}/blog/gurgaon-manesar-master-plan-2031-explained`,
@@ -2042,7 +2072,7 @@ for (const project of PROJECTS) {
     description: project.description,
     url: projectUrl,
     image: projectImage,
-    datePosted: '2026-12-04',
+    datePosted: '2026-12-05',
     availableAtOrFrom: {
       '@type': 'Place',
       name: `${project.name}, ${project.location}`,
@@ -2666,7 +2696,7 @@ for (const sector of SECTOR_MAPS) {
     publisher: { '@type': 'Organization', name: 'LSR Realty', url: SITE_URL },
     mapType: isMasterPlan ? 'https://schema.org/ZoningMap' : 'https://schema.org/UrbanMap',
     license: 'https://dtcpharyana.gov.in/',
-    dateModified: '2026-12-04',
+    dateModified: '2026-12-05',
     potentialAction: {
       '@type': 'DownloadAction',
       name: isMasterPlan ? 'Download Gurgaon Master Plan 2031 Map' : `Download ${sector.name} Layout Map`,
@@ -2875,10 +2905,10 @@ const BLOG_SIGNIFICANT_LINKS = {
 // Explicit dateModified for published posts — signals content freshness to Google without
 // touching constants.tsx (which would affect frontend rendering).
 const BLOG_DATE_MODIFIED = {
-  'golf-course-extension-road-vs-golf-course-road-gurgaon': '2026-12-04',
-  'gurgaon-manesar-master-plan-2031-explained': '2026-12-04',
-  'nri-real-estate-buying-guide-gurgaon': '2026-12-04',
-  'dlf-arbour-vs-dlf-privana-gurgaon': '2026-12-04',
+  'golf-course-extension-road-vs-golf-course-road-gurgaon': '2026-12-05',
+  'gurgaon-manesar-master-plan-2031-explained': '2026-12-05',
+  'nri-real-estate-buying-guide-gurgaon': '2026-12-05',
+  'dlf-arbour-vs-dlf-privana-gurgaon': '2026-12-05',
 };
 
 for (const post of publishedPosts) {
