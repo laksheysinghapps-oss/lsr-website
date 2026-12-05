@@ -2750,6 +2750,16 @@ const BLOG_FAQ_SCHEMAS = {
         name: 'Which luxury residential projects are available on Golf Course Extension Road, Gurgaon?',
         acceptedAnswer: { '@type': 'Answer', text: 'Active luxury and ultra-luxury projects on Golf Course Extension Road (GCER) in 2026 include: DLF The Arbour (Sector 63, ultra-luxury 4 BHK, resale ₹12.44 Cr+), DLF Privana South (Sector 76–77, luxury 4 BHK, ₹7.5 Cr+), Hines Elevate Vista (Sector 63A, new launch 3.5 & 4.5 BHK, ₹7.5 Cr+, HARERA 69/2026), Max Estate 59 (Sector 59, ultra-luxury 4 BHK & penthouses), TARC Ishva (Sector 63A, ultra-luxury 4 BHK), and Whiteland The Aspen (Sector 76, luxury 3 & 4 BHK). LSR Realty is an authorised advisor for all these projects. Contact +91 8448660019 or marketing@lsrrealty.com.' },
       },
+      {
+        '@type': 'Question',
+        name: 'Is Gurgaon GCER better than Noida Expressway for real estate investment in 2026?',
+        acceptedAnswer: { '@type': 'Answer', text: 'Gurgaon\'s Golf Course Extension Road (GCER) has delivered superior capital appreciation compared to Noida Expressway for luxury residential: GCER has averaged 15–20% annual price growth since 2022, while Noida Expressway luxury projects have appreciated 8–12%. However, Noida Expressway offers a lower entry price (₹8,000–₹14,000/sqft vs ₹15,000–₹31,500/sqft on GCER) and stronger rental yields in mid-segment. For HNI investors with ₹5 Cr+ budget, GCER offers better appreciation and product quality. For investors with ₹2–4 Cr budget, Noida Sector 150 and Greater Noida West offer attractive returns. LSR Realty advises on both corridors — contact +91 8448660019 for a data-backed comparison.' },
+      },
+      {
+        '@type': 'Question',
+        name: 'Which is the best investment in Delhi NCR for 2027 — Gurgaon, Noida or Greater Noida?',
+        acceptedAnswer: { '@type': 'Answer', text: 'Delhi NCR investment comparison for 2027: (1) Gurgaon GCER — highest appreciation potential (12–18% forecast), luxury segment, ₹15,000–₹31,500/sqft; ideal for HNI capital appreciation and Grade A office. (2) Noida Expressway — tech sector-driven demand, 6–10% appreciation forecast, ₹8,000–₹14,000/sqft; best for mid-luxury with rental income. (3) Greater Noida West — highest rental yield corridor, 10–15% appreciation forecast, ₹4,000–₹8,000/sqft; best for mid-segment first-time investor. The right choice depends on budget, holding period, and income vs appreciation priority. LSR Realty advises across all three corridors — contact +91 8448660019.' },
+      },
     ],
   },
   'gurgaon-manesar-master-plan-2031-explained': {
@@ -2807,6 +2817,16 @@ const BLOG_FAQ_SCHEMAS = {
         name: 'How can NRIs repatriate money from a property sale in India?',
         acceptedAnswer: { '@type': 'Answer', text: 'NRI repatriation depends on how the purchase was funded: NRE-funded property allows full proceeds to be repatriated after paying applicable LTCG tax; NRO-funded property is capped at USD 1 million per financial year. A CA certificate in Form 15CB and Form 15CA filing are required before the bank releases the remittance. Repatriation should be planned before the sale, not after, especially if DTAA treaty benefits or Section 54 reinvestment deferral are involved.' },
       },
+      {
+        '@type': 'Question',
+        name: 'Which city in Delhi NCR is best for NRI property investment in 2026?',
+        acceptedAnswer: { '@type': 'Answer', text: 'For NRI property investment in Delhi NCR in 2026, Gurgaon (Gurugram) is the preferred destination for three reasons: (1) highest capital appreciation corridor in NCR — Golf Course Extension Road projects have delivered 15–20% annual growth; (2) strongest developer quality and RERA compliance — DLF, Hines, Emaar, and Max Estates deliver Grade A product; (3) well-established rental market with 2.5–4% yields on luxury apartments. Noida Sector 150 is an emerging option for NRIs with a lower budget, offering 6–10% appreciation potential at ₹8,000–₹14,000/sqft. LSR Realty\'s dedicated NRI Desk advises on both cities — contact +91 8448660019 or marketing@lsrrealty.com.' },
+      },
+      {
+        '@type': 'Question',
+        name: 'Can an NRI invest in Gurgaon real estate remotely from the US, UK or UAE?',
+        acceptedAnswer: { '@type': 'Answer', text: 'Yes. LSR Realty has successfully managed NRI property transactions for clients in the US, UK, UAE, Singapore, Canada, and Australia — entirely remotely. The process: (1) virtual consultation and project shortlist; (2) digital sharing of cost sheets, floor plans, and RERA documents; (3) booking via wire transfer from NRE account; (4) Power of Attorney (PoA) apostilled in the NRI\'s country for registration and payments; (5) possession and rental management handled by LSR Realty. No India visit is required unless the NRI specifically wants to do a site visit before purchase. Contact NRI desk: +91 8448660019 or marketing@lsrrealty.com.' },
+      },
     ],
   },
   'dlf-arbour-vs-dlf-privana-gurgaon': {
@@ -2844,10 +2864,10 @@ const BLOG_FAQ_SCHEMAS = {
 
 // article:tag OG meta per blog post — improves social sharing and topic signals
 const BLOG_ARTICLE_TAGS = {
-  'golf-course-extension-road-vs-golf-course-road-gurgaon': ['Golf Course Extension Road', 'Golf Course Road', 'Gurgaon real estate investment', 'GCER Gurgaon', 'property investment Gurgaon', 'luxury apartments GCER'],
-  'gurgaon-manesar-master-plan-2031-explained': ['Gurgaon Master Plan 2031', 'Gurugram Master Plan 2031', 'DTCP Haryana', 'property investment Gurgaon', 'Gurgaon real estate', 'land use Gurgaon'],
-  'nri-real-estate-buying-guide-gurgaon': ['NRI property investment India', 'NRI buying property Gurugram', 'FEMA NRI property', 'NRE NRO account property', 'NRI real estate Gurgaon', 'NRI power of attorney India', 'NRI home loan India', 'RERA NRI buyer'],
-  'dlf-arbour-vs-dlf-privana-gurgaon': ['DLF Arbour Sector 63', 'DLF Privana South', 'DLF Privana Gurgaon', 'GCER luxury apartments', 'Gurgaon real estate investment', 'luxury apartments Gurgaon 2026', 'DLF resale Gurgaon', 'Gurgaon HNI property'],
+  'golf-course-extension-road-vs-golf-course-road-gurgaon': ['Golf Course Extension Road', 'Golf Course Road', 'Gurgaon real estate investment', 'GCER Gurgaon', 'property investment Gurgaon', 'luxury apartments GCER', 'Delhi NCR property investment', 'Gurgaon vs Noida 2026'],
+  'gurgaon-manesar-master-plan-2031-explained': ['Gurgaon Master Plan 2031', 'Gurugram Master Plan 2031', 'DTCP Haryana', 'property investment Gurgaon', 'Gurgaon real estate', 'land use Gurgaon', 'Delhi NCR master plan', 'NCR real estate zones'],
+  'nri-real-estate-buying-guide-gurgaon': ['NRI property investment India', 'NRI buying property Gurugram', 'FEMA NRI property', 'NRE NRO account property', 'NRI real estate Gurgaon', 'NRI power of attorney India', 'NRI home loan India', 'RERA NRI buyer', 'NRI investment Delhi NCR', 'NRI property consultant India'],
+  'dlf-arbour-vs-dlf-privana-gurgaon': ['DLF Arbour Sector 63', 'DLF Privana South', 'DLF Privana Gurgaon', 'GCER luxury apartments', 'Gurgaon real estate investment', 'luxury apartments Gurgaon 2026', 'DLF resale Gurgaon', 'Gurgaon HNI property', 'DLF Delhi NCR', 'luxury property Delhi NCR 2026'],
 };
 
 // SEO-optimised short titles for blog posts whose full title exceeds 65 chars
@@ -2861,13 +2881,13 @@ const BLOG_TITLE_OVERRIDES = {
 // Per-blog keyword sets — specific long-tail keywords per post rather than generic cross-post keywords
 const BLOG_KEYWORDS = {
   'golf-course-extension-road-vs-golf-course-road-gurgaon':
-    'Golf Course Extension Road, GCER Gurgaon, Golf Course Road Gurgaon, Golf Course Extension Road property rates, Golf Course Extension Road price per sqft 2026, GCER vs GCR Gurgaon, property rates GCER 2026, best area invest Gurgaon 2026, DLF Arbour Sector 63, DLF Privana Gurgaon, Hines Elevate Vista Sector 63A, new launch GCER 2026, ultra luxury projects GCER 2026, luxury apartments Golf Course Extension Road, Gurgaon luxury residential 2026, Gurgaon real estate investment, luxury property Delhi NCR, best area invest Delhi NCR 2026, real estate broker Delhi NCR, LSR Realty',
+    'Golf Course Extension Road, GCER Gurgaon, Golf Course Road Gurgaon, Golf Course Extension Road property rates, Golf Course Extension Road price per sqft 2026, GCER vs GCR Gurgaon, property rates GCER 2026, best area invest Gurgaon 2026, DLF Arbour Sector 63, DLF Privana Gurgaon, Hines Elevate Vista Sector 63A, new launch GCER 2026, ultra luxury projects GCER 2026, luxury apartments Golf Course Extension Road, Gurgaon luxury residential 2026, Gurgaon real estate investment, luxury property Delhi NCR, best area invest Delhi NCR 2026, real estate broker Delhi NCR, Gurgaon vs Noida investment 2026, GCER vs Noida Expressway investment, best corridor invest Delhi NCR 2026, property appreciation Delhi NCR 2026 2027, capital appreciation Gurgaon 2027, luxury property investment Delhi NCR 2027, real estate outlook Delhi NCR 2027, LSR Realty',
   'gurgaon-manesar-master-plan-2031-explained':
-    'Gurgaon Manesar Master Plan 2031, Gurgaon Master Plan 2031 explained, DTCP Haryana master plan, Gurgaon land use zones, Gurugram development plan 2031, Gurgaon property zones, Gurgaon master plan 2031 vs 2041, Gurgaon real estate, property investment Gurugram, real estate investment Delhi NCR, Delhi NCR master plan, property consultant Delhi NCR, LSR Realty',
+    'Gurgaon Manesar Master Plan 2031, Gurgaon Master Plan 2031 explained, DTCP Haryana master plan, Gurgaon land use zones, Gurugram development plan 2031, Gurgaon property zones, Gurgaon master plan 2031 vs 2041, Gurgaon real estate, property investment Gurugram, real estate investment Delhi NCR, Delhi NCR master plan, property consultant Delhi NCR, Delhi NCR urban development plan, NCR master plan 2031, Delhi master plan 2041, Noida master plan 2031, land use Delhi NCR, Delhi NCR real estate zones, real estate advisory Delhi NCR, LSR Realty',
   'nri-real-estate-buying-guide-gurgaon':
-    'NRI property investment India, NRI buying property Gurgaon, FEMA NRI real estate, NRE NRO account property investment, NRI real estate Gurugram, NRI home loan India, RERA NRI buyer, Power of Attorney NRI India, NRI property tax India, repatriation NRI property sale, NRI buying guide Gurugram 2026, NRI property investment Delhi NCR, NRI real estate advisor Delhi NCR, NRI property consultant India, NRI buying property Delhi, LSR Realty',
+    'NRI property investment India, NRI buying property Gurgaon, FEMA NRI real estate, NRE NRO account property investment, NRI real estate Gurugram, NRI home loan India, RERA NRI buyer, Power of Attorney NRI India, NRI property tax India, repatriation NRI property sale, NRI buying guide Gurugram 2026, NRI property investment Delhi NCR, NRI real estate advisor Delhi NCR, NRI property consultant India, NRI buying property Delhi, NRI investment Noida, NRI investment Greater Noida, NRI buying property NCR 2026, NRI property consultant Gurgaon, NRI real estate advisory India 2026, best city NRI property investment India, NRI luxury property Gurgaon, NRI flat Gurgaon, NRI apartment Delhi NCR, LSR Realty',
   'dlf-arbour-vs-dlf-privana-gurgaon':
-    'DLF Arbour vs DLF Privana South, DLF Arbour Sector 63 resale price, DLF Arbour resale price 2026, DLF Arbour price per sqft 2026, DLF Arbour 4 BHK price 2026, DLF Arbour 12 crore, DLF Arbour 10 crore, DLF Privana South price 2026, DLF Privana South 4 BHK price, DLF Arbour investment, DLF Privana Gurgaon, DLF Arbour vs Privana which is better Gurgaon, GCER luxury apartments, Golf Course Extension Road property, DLF resale Gurgaon, luxury 4 BHK Gurgaon, Gurgaon HNI property investment, luxury property Delhi NCR, HNI real estate Delhi NCR, DLF projects Delhi NCR, LSR Realty',
+    'DLF Arbour vs DLF Privana South, DLF Arbour Sector 63 resale price, DLF Arbour resale price 2026, DLF Arbour price per sqft 2026, DLF Arbour 4 BHK price 2026, DLF Arbour 12 crore, DLF Arbour 10 crore, DLF Privana South price 2026, DLF Privana South 4 BHK price, DLF Arbour investment, DLF Privana Gurgaon, DLF Arbour vs Privana which is better Gurgaon, GCER luxury apartments, Golf Course Extension Road property, DLF resale Gurgaon, luxury 4 BHK Gurgaon, Gurgaon HNI property investment, luxury property Delhi NCR, HNI real estate Delhi NCR, DLF projects Delhi NCR, best DLF project 2026, DLF luxury project Delhi NCR, DLF apartment resale Delhi NCR, DLF channel partner Gurgaon, LSR Realty',
 };
 
 // Per-blog significantLink — cross-links between posts signal topical authority clusters to Google
