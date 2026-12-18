@@ -20,7 +20,7 @@ const contactStructuredData = [
     mainEntity: {
       '@type': 'RealEstateAgent',
       name: 'LSR Realty',
-      telephone: '+91-8448660019',
+      telephone: '+91-8448660818',
       email: 'marketing@lsrrealty.com',
       address: {
         '@type': 'PostalAddress',
@@ -120,8 +120,8 @@ const Contact: React.FC = () => {
               <Phone className="text-lsr-gold w-6 h-6 mt-1" />
               <div>
                 <h3 className="text-lg font-serif text-white">Phone</h3>
-                <a href="tel:+918448660019" className="text-gray-400 hover:text-lsr-gold transition-colors">
-                  +918448660019
+                <a href="tel:+918448660818" className="text-gray-400 hover:text-lsr-gold transition-colors">
+                  +918448660818
                 </a>
               </div>
             </div>
