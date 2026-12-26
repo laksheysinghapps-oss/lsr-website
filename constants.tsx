@@ -1555,7 +1555,7 @@ export const INSIGHTS: Insight[] = [
 ];
 
 export const COMPANY_DETAILS = {
-  address: "911, Magnum Global Towers, Gurgaon, India",
+  address: "911, Magnum Global Park, Sector 58, Gurugram, India",
   phone: "+918448660818",
   email: "marketing@lsrrealty.com",
   founder: "Founder Name",
